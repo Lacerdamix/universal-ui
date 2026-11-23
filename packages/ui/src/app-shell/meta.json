@@ -1,0 +1,19 @@
+{
+  "name": "app-shell",
+  "title": "AppShell",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Estrutura de aplicação: link \"Pular para o conteúdo\", menu lateral com grupos e itens, barra do topo e `main`. O menu lateral recolhe para só ícones no desktop e vira painel deslizante com foco preso no celular. Itens aceitam o Link do roteador por `render`.",
+  "exports": ["AppShell", "Sidebar", "SidebarHeader", "SidebarNav", "SidebarGroup", "SidebarItem", "SidebarFooter", "Topbar"],
+  "props": [
+    "AppShell: sidebar, topbar, collapsed / defaultCollapsed / onCollapsedChange, mobileOpen / onMobileOpenChange, mainId, labels",
+    "SidebarNav: label",
+    "SidebarGroup: label",
+    "SidebarItem: href, icon, current, suffix, render",
+    "Topbar: actions"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["button"],
+  "covers": ["App Shell", "Sidebar", "Collapsible Sidebar", "Topbar", "Header", "Mobile Navigation"],
+  "related": ["navbar", "bottom-navigation", "page-header", "breadcrumbs"]
+}

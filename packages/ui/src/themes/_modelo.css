@@ -1,0 +1,22 @@
+/* Modelo de tema. Copie para <produto>.css, troque "produto" e preencha SÓ com valores
+   da identidade oficial. O que ficar comentado herda do tema universal.
+   Um tema muda aparência; nunca muda comportamento. Veja docs/THEMES.md. */
+[data-theme="produto"] {
+  /* --uui-background: ; */
+  /* --uui-foreground: ; */
+  /* --uui-surface: ; */
+  /* --uui-surface-elevated: ; */
+  /* --uui-primary: ; */
+  /* --uui-primary-foreground: ;  contraste mínimo 4,5:1 sobre --uui-primary */
+  /* --uui-secondary: ; --uui-secondary-foreground: ; */
+  /* --uui-muted: ; --uui-muted-foreground: ; */
+  /* --uui-accent: ; --uui-accent-foreground: ; */
+  /* --uui-border: ; --uui-border-strong: ;  strong: 3:1 sobre o fundo */
+  /* --uui-focus-ring: ; */
+  /* --uui-font-sans: ; --uui-font-heading: ; --uui-weight-heading: ; */
+  /* --uui-radius-sm: ; --uui-radius-md: ; --uui-radius-lg: ; --uui-radius-xl: ; */
+}
+
+[data-theme="produto"][data-mode="dark"] {
+  /* os mesmos tokens, com os valores do modo escuro */
+}

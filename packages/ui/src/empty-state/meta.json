@@ -1,0 +1,13 @@
+{
+  "name": "empty-state",
+  "title": "Empty State",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Estados de tela inteira ou de lista: EmptyState (ícone, título, descrição, ação), ErrorState (role=\"alert\" com tentar de novo) e LoadingState (spinner e texto em role=\"status\").",
+  "exports": ["EmptyState", "ErrorState", "LoadingState"],
+  "props": ["EmptyState: icon, title, description, action", "ErrorState: title, description, onRetry, retryLabel, icon, action", "LoadingState: label"],
+  "dependencies": [],
+  "uses": ["button", "spinner"],
+  "covers": ["Empty State", "Error State", "Loading State"],
+  "related": ["alert", "skeleton"]
+}

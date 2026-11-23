@@ -1,0 +1,12 @@
+{
+  "name": "separator",
+  "title": "Separator",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Linha divisória horizontal ou vertical, com rótulo central opcional. Sem rótulo é um <hr> nativo.",
+  "exports": ["Separator"],
+  "props": ["orientation: horizontal|vertical", "label"],
+  "dependencies": [],
+  "covers": ["Separator", "Divider"],
+  "related": ["card"]
+}

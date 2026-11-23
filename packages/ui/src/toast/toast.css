@@ -1,0 +1,83 @@
+/* Só o empilhamento fica em CSS: o resto do toast está em Tailwind no toast.tsx.
+   O Base UI publica --toast-index (0 = o mais novo), --toast-height, --toast-offset-y e o arrasto.
+   Recolhida, cada toast de trás encolhe e aparece só uma faixa (--peek). Aberta (hover ou foco), viram uma lista. */
+
+/* -1: pilha embaixo, cresce para cima. 1: pilha em cima, cresce para baixo. */
+[data-slot="toast-viewport"] {
+  --toast-dir: -1;
+
+  &[data-position^="top"] {
+    --toast-dir: 1;
+  }
+}
+
+[data-slot="toast"] {
+  --gap: var(--uui-space-3);
+  --peek: var(--uui-space-3);
+  --scale: calc(max(0, 1 - (var(--toast-index) * 0.06)));
+  --shrink: calc(1 - var(--scale));
+  --height: var(--toast-frontmost-height, var(--toast-height));
+  --offset-y: calc(var(--toast-swipe-movement-y) + var(--toast-dir) * (var(--toast-offset-y) + var(--toast-index) * var(--gap)));
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: calc(var(--uui-z-toast) - var(--toast-index)); /* ordem local: o viewport já cria o contexto de empilhamento */
+  height: var(--height);
+  transform-origin: bottom center;
+  transform: translateX(var(--toast-swipe-movement-x))
+    translateY(calc(var(--toast-swipe-movement-y) + var(--toast-dir) * (var(--toast-index) * var(--peek) + var(--shrink) * var(--height)))) scale(var(--scale));
+  transition:
+    transform var(--uui-duration-slow) var(--uui-ease),
+    opacity var(--uui-duration-slow) var(--uui-ease),
+    height var(--uui-duration-fast) var(--uui-ease);
+
+  [data-position^="top"] > & {
+    top: 0;
+    bottom: auto;
+    transform-origin: top center;
+  }
+
+  &[data-expanded] {
+    height: var(--toast-height);
+    transform: translateX(var(--toast-swipe-movement-x)) translateY(var(--offset-y));
+  }
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    transform: translateY(calc(var(--toast-dir) * -150%));
+  }
+
+  &[data-ending-style] {
+    &[data-swipe-direction="up"] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) - 150%));
+    }
+
+    &[data-swipe-direction="down"] {
+      transform: translateY(calc(var(--toast-swipe-movement-y) + 150%));
+    }
+
+    &[data-swipe-direction="left"] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) - 150%)) translateY(var(--offset-y));
+    }
+
+    &[data-swipe-direction="right"] {
+      transform: translateX(calc(var(--toast-swipe-movement-x) + 150%)) translateY(var(--offset-y));
+    }
+  }
+
+  /* Cobre o vão entre toasts para o hover não cair ao mover o mouse pela pilha aberta. */
+  &::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: calc(var(--gap) + 1px);
+  }
+
+  [data-position^="top"] > &::after {
+    top: auto;
+    bottom: 100%;
+  }
+}

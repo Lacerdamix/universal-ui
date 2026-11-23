@@ -1,0 +1,13 @@
+{
+  "name": "switch",
+  "title": "Switch",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Chave liga/desliga: checkbox nativo com role=\"switch\", rótulo (children) e descrição. Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+  "exports": ["Switch"],
+  "props": ["children (rótulo)", "description", "invalid", "todos os atributos de <input type=checkbox>"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Switch"],
+  "related": ["field", "checkbox"]
+}

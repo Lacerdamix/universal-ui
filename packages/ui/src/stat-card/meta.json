@@ -1,0 +1,16 @@
+{
+  "name": "stat-card",
+  "title": "StatCard",
+  "category": "dashboards",
+  "status": "estavel",
+  "description": "Cartão de indicador com rótulo, valor, variação (seta, sinal e cor), texto de comparação, slot para gráfico pequeno e estado de carregando. O `TrendIndicator` também funciona sozinho.",
+  "exports": ["StatCard", "TrendIndicator"],
+  "props": [
+    "StatCard: label, value, trend, comparison, chart, icon, loading, loadingLabel",
+    "TrendIndicator: value (pontos percentuais), invert, format, labels"
+  ],
+  "css": true,
+  "dependencies": [],
+  "covers": ["KPI Card", "Metric Card", "Stat Card", "Trend Indicator"],
+  "related": ["sparkline", "dashboard-grid"]
+}

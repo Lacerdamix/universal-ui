@@ -1,0 +1,13 @@
+{
+  "name": "field-group",
+  "title": "FieldGroup",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Agrupa campos relacionados em um fieldset com legend, descrição e grade responsiva de até 4 colunas, que responde à largura do próprio grupo (container query). `disabled` desabilita os campos de dentro.",
+  "exports": ["FieldGroup"],
+  "props": ["legend", "hideLegend", "description", "columns: 1|2|3|4", "disabled", "todos os atributos de <fieldset>"],
+  "dependencies": [],
+  "uses": [],
+  "covers": ["Field Group"],
+  "related": ["field", "radio-group"]
+}

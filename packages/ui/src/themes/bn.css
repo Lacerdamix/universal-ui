@@ -1,0 +1,49 @@
+/* Tema BN Institutional (Boas Novas Church).
+   Fonte: manual da marca v1.0.0 (mar/2023), em ~/Marca-Boas-Novas (skill marca-boas-novas).
+   Oficiais: Algodão #F0EEE8, Preto #000000, Verde #1B7A3E, Aktiv Grotesk Ex (títulos), Aktiv Grotesk (texto).
+   Derivados (não estão no manual): surface, muted, accent e border, misturados a partir das cores oficiais.
+   As fontes são pagas e NÃO vêm neste pacote: a aplicação carrega ~/Marca-Boas-Novas/web/tokens.css. */
+[data-theme="bn"] {
+  --uui-background: #f0eee8;
+  --uui-foreground: #000000;
+  --uui-surface: color-mix(in srgb, #ffffff 45%, #f0eee8);
+  --uui-surface-elevated: #ffffff;
+  --uui-primary: #1b7a3e;
+  --uui-primary-foreground: #f0eee8;
+  --uui-secondary: color-mix(in srgb, #000000 8%, #f0eee8);
+  --uui-secondary-foreground: #000000;
+  --uui-muted: color-mix(in srgb, #000000 6%, #f0eee8);
+  --uui-muted-foreground: color-mix(in srgb, #000000 68%, #f0eee8);
+  --uui-accent: color-mix(in srgb, #1b7a3e 14%, #f0eee8);
+  --uui-accent-foreground: #000000;
+  --uui-border: color-mix(in srgb, #000000 16%, #f0eee8);
+  --uui-border-strong: color-mix(in srgb, #000000 55%, #f0eee8);
+  --uui-focus-ring: #1b7a3e;
+  --uui-font-sans: "Aktiv Grotesk", Arial, sans-serif;
+  --uui-font-heading: "Aktiv Grotesk Ex", "Aktiv Grotesk", Arial, sans-serif;
+  --uui-weight-heading: 500;
+  --uui-radius-sm: 0.125rem;
+  --uui-radius-md: 0.25rem;
+  --uui-radius-lg: 0.375rem;
+  --uui-radius-xl: 0.5rem;
+}
+
+[data-theme="bn"][data-mode="dark"] {
+  --uui-background: #000000;
+  --uui-foreground: #f0eee8;
+  --uui-surface: color-mix(in srgb, #f0eee8 7%, #000000);
+  --uui-surface-elevated: color-mix(in srgb, #f0eee8 11%, #000000);
+  --uui-primary: #1b7a3e;
+  --uui-primary-foreground: #f0eee8;
+  --uui-secondary: color-mix(in srgb, #f0eee8 14%, #000000);
+  --uui-secondary-foreground: #f0eee8;
+  --uui-muted: color-mix(in srgb, #f0eee8 10%, #000000);
+  --uui-muted-foreground: color-mix(in srgb, #f0eee8 68%, #000000);
+  --uui-accent: color-mix(in srgb, #1b7a3e 30%, #000000);
+  --uui-accent-foreground: #f0eee8;
+  --uui-border: color-mix(in srgb, #f0eee8 18%, #000000);
+  --uui-border-strong: color-mix(in srgb, #f0eee8 50%, #000000);
+  --uui-focus-ring: #f0eee8;
+  /* Verde sobre preto dá 3,9:1: insuficiente para texto pequeno. Links usam a cor do texto. */
+  --uui-link: #f0eee8;
+}

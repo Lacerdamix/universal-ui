@@ -1,0 +1,9 @@
+/* CSS do Storybook. Sem preflight de propósito: os componentes não podem depender do reset do Tailwind,
+   porque apps sem Tailwind usam o styles.css compilado, que não tem reset. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./tokens.css";
+@import "./theme.css";
+@import "../themes/bn.css";
+@import "../themes/exemplo.css";
+@source "../";

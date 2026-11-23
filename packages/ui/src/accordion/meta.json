@@ -1,0 +1,18 @@
+{
+  "name": "accordion",
+  "title": "Accordion",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Seções que abrem e fecham, uma por vez ou várias (`multiple`), com animação de altura e título no nível certo da página.",
+  "exports": ["Accordion", "AccordionItem", "AccordionTrigger", "AccordionContent"],
+  "props": [
+    "Accordion: multiple, value, defaultValue, onValueChange, disabled, keepMounted, hiddenUntilFound",
+    "AccordionItem: value, disabled, onOpenChange",
+    "AccordionTrigger: level 2-6",
+    "AccordionContent: keepMounted"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Accordion"],
+  "related": ["tabs"]
+}

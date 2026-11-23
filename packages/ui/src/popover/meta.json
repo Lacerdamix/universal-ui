@@ -1,0 +1,18 @@
+{
+  "name": "popover",
+  "title": "Popover",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Painel flutuante ancorado a um gatilho, com conteúdo interativo, título e seta opcionais. Fecha com Esc ou clique fora e devolve o foco.",
+  "exports": ["Popover", "PopoverTrigger", "PopoverContent", "PopoverTitle", "PopoverDescription", "PopoverClose"],
+  "props": [
+    "Popover: open, defaultOpen, onOpenChange, modal",
+    "PopoverTrigger: render, openOnHover, delay",
+    "PopoverContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow",
+    "PopoverClose: render"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Popover"],
+  "related": ["tooltip", "hover-card", "menu", "dialog"]
+}

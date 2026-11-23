@@ -1,0 +1,25 @@
+{
+  "name": "number-input",
+  "title": "NumberInput",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Campo numérico com botões de mais e menos, setas do teclado, mínimo, máximo, passo e formatação por idioma. Devolve number (ou null); com React Hook Form use Controller.",
+  "exports": ["NumberInput"],
+  "props": [
+    "value / defaultValue / onValueChange (number | null)",
+    "min",
+    "max",
+    "step",
+    "format (Intl.NumberFormatOptions)",
+    "locale",
+    "size: sm|md|lg",
+    "invalid",
+    "incrementLabel",
+    "decrementLabel",
+    "name, disabled, readOnly, required e demais atributos de <input>"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["input", "field"],
+  "covers": ["Number Input"],
+  "related": ["input", "slider", "field"]
+}

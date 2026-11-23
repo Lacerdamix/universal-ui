@@ -1,0 +1,18 @@
+{
+  "name": "tabs",
+  "title": "Tabs",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Abas com lista, gatilhos, painéis e indicador deslizante, na horizontal (rola de lado no celular) ou na vertical. Navegação por setas.",
+  "exports": ["Tabs", "TabsList", "TabsTrigger", "TabsContent"],
+  "props": [
+    "Tabs: value, defaultValue, onValueChange, orientation horizontal|vertical",
+    "TabsList: indicator, activateOnFocus, loopFocus",
+    "TabsTrigger: value, disabled",
+    "TabsContent: value, keepMounted"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Tabs"],
+  "related": ["accordion"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "password-input",
+  "title": "PasswordInput",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Campo de senha com botão de mostrar e ocultar (aria-pressed e nome que muda). Não mede força nem valida; liga-se ao Field em volta.",
+  "exports": ["PasswordInput"],
+  "props": ["showLabel", "hideLabel", "size: sm|md|lg", "invalid", "todos os atributos de <input>"],
+  "dependencies": [],
+  "uses": ["input", "field"],
+  "covers": ["Password Input"],
+  "related": ["input", "field"]
+}

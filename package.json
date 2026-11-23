@@ -1,0 +1,30 @@
+{
+  "name": "universal-ui",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "gen": "node scripts/gen.mjs",
+    "build": "pnpm gen && pnpm --filter @lacerdamix/ui build",
+    "test": "pnpm --filter @lacerdamix/ui test",
+    "typecheck": "pnpm --filter @lacerdamix/ui typecheck",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "storybook": "pnpm --filter @lacerdamix/ui storybook",
+    "build-storybook": "pnpm --filter @lacerdamix/ui build-storybook",
+    "demo": "pnpm --filter demo dev",
+    "check": "pnpm gen --check && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm --filter demo build && node scripts/check-external.mjs",
+    "registry:build": "pnpm gen && pnpm dlx shadcn@4.23.0 build registry.json -o registry/r",
+    "registry:serve": "python3 -m http.server 4873 --bind 127.0.0.1 --directory registry/r",
+    "changeset": "changeset",
+    "version": "changeset version"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@changesets/cli": "^3.0.3",
+    "typescript": "^7.0.2"
+  }
+}

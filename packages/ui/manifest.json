@@ -1,0 +1,2118 @@
+{
+  "package": "@lacerdamix/ui",
+  "version": "0.1.0",
+  "generatedBy": "scripts/gen.mjs",
+  "css": {
+    "tailwind": "@import \"tailwindcss\"; @import \"@lacerdamix/ui/theme.css\";",
+    "semTailwind": "import \"@lacerdamix/ui/styles.css\";",
+    "themes": [
+      "@lacerdamix/ui/themes/bn.css",
+      "@lacerdamix/ui/themes/exemplo.css"
+    ]
+  },
+  "themes": [
+    "universal",
+    "bn",
+    "exemplo"
+  ],
+  "components": [
+    {
+      "name": "accordion",
+      "title": "Accordion",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Seções que abrem e fecham, uma por vez ou várias (`multiple`), com animação de altura e título no nível certo da página.",
+      "import": "import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/accordion/accordion.tsx",
+      "story": "packages/ui/src/accordion/accordion.stories.tsx",
+      "exports": [
+        "Accordion",
+        "AccordionItem",
+        "AccordionTrigger",
+        "AccordionContent"
+      ],
+      "props": [
+        "Accordion: multiple, value, defaultValue, onValueChange, disabled, keepMounted, hiddenUntilFound",
+        "AccordionItem: value, disabled, onOpenChange",
+        "AccordionTrigger: level 2-6",
+        "AccordionContent: keepMounted"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "tabs"
+      ],
+      "covers": [
+        "Accordion"
+      ],
+      "source": null
+    },
+    {
+      "name": "action-bar",
+      "title": "ActionBar",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Barra de ações presa na base ou no topo de uma área que rola (salvar e cancelar de um formulário longo, ações em lote), com texto de contexto. No celular as ações ocupam a largura toda e respeitam a área segura.",
+      "import": "import { ActionBar } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/action-bar/action-bar.tsx",
+      "story": "packages/ui/src/action-bar/action-bar.stories.tsx",
+      "exports": [
+        "ActionBar"
+      ],
+      "props": [
+        "position: bottom|top",
+        "sticky",
+        "info",
+        "label"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "page-header",
+        "button"
+      ],
+      "covers": [
+        "Action Bar",
+        "Sticky Toolbar"
+      ],
+      "source": null
+    },
+    {
+      "name": "alert",
+      "title": "Alert",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Aviso em linha com quatro variantes, cada uma com ícone próprio além da cor. Tem título, descrição, espaço para ação e botão de dispensar.",
+      "import": "import { Alert } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/alert/alert.tsx",
+      "story": "packages/ui/src/alert/alert.stories.tsx",
+      "exports": [
+        "Alert"
+      ],
+      "props": [
+        "variant: info|success|warning|error",
+        "title",
+        "icon",
+        "action",
+        "dismissible",
+        "onDismiss",
+        "dismissLabel"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "button",
+        "empty-state"
+      ],
+      "covers": [
+        "Alert"
+      ],
+      "source": null
+    },
+    {
+      "name": "alert-dialog",
+      "title": "Alert Dialog",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Confirmação que exige resposta: não fecha clicando fora, tem título, descrição, ação e cancelar. Reaproveita a janela e as classes do Dialog.",
+      "import": "import { AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogTitle, AlertDialogDescription, AlertDialogFooter, AlertDialogCancel, AlertDialogAction } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/alert-dialog/alert-dialog.tsx",
+      "story": "packages/ui/src/alert-dialog/alert-dialog.stories.tsx",
+      "exports": [
+        "AlertDialog",
+        "AlertDialogTrigger",
+        "AlertDialogContent",
+        "AlertDialogTitle",
+        "AlertDialogDescription",
+        "AlertDialogFooter",
+        "AlertDialogCancel",
+        "AlertDialogAction"
+      ],
+      "props": [
+        "AlertDialog: open, defaultOpen, onOpenChange",
+        "AlertDialogContent: size sm|md|lg",
+        "AlertDialogAction: variant primary|danger, size",
+        "AlertDialogCancel: size",
+        "AlertDialogTrigger: render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "dialog",
+        "button"
+      ],
+      "related": [
+        "dialog",
+        "button"
+      ],
+      "covers": [
+        "Alert Dialog"
+      ],
+      "source": null
+    },
+    {
+      "name": "app-shell",
+      "title": "AppShell",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Estrutura de aplicação: link \"Pular para o conteúdo\", menu lateral com grupos e itens, barra do topo e `main`. O menu lateral recolhe para só ícones no desktop e vira painel deslizante com foco preso no celular. Itens aceitam o Link do roteador por `render`.",
+      "import": "import { AppShell, Sidebar, SidebarHeader, SidebarNav, SidebarGroup, SidebarItem, SidebarFooter, Topbar } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/app-shell/app-shell.tsx",
+      "story": "packages/ui/src/app-shell/app-shell.stories.tsx",
+      "exports": [
+        "AppShell",
+        "Sidebar",
+        "SidebarHeader",
+        "SidebarNav",
+        "SidebarGroup",
+        "SidebarItem",
+        "SidebarFooter",
+        "Topbar"
+      ],
+      "props": [
+        "AppShell: sidebar, topbar, collapsed / defaultCollapsed / onCollapsedChange, mobileOpen / onMobileOpenChange, mainId, labels",
+        "SidebarNav: label",
+        "SidebarGroup: label",
+        "SidebarItem: href, icon, current, suffix, render",
+        "Topbar: actions"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "button"
+      ],
+      "related": [
+        "navbar",
+        "bottom-navigation",
+        "page-header",
+        "breadcrumbs"
+      ],
+      "covers": [
+        "App Shell",
+        "Sidebar",
+        "Collapsible Sidebar",
+        "Topbar",
+        "Header",
+        "Mobile Navigation"
+      ],
+      "source": null
+    },
+    {
+      "name": "avatar",
+      "title": "Avatar",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Foto de perfil com iniciais de reserva quando a imagem falta ou falha, em três tamanhos. AvatarGroup sobrepõe avatares com limite e \"+N\".",
+      "import": "import { Avatar, AvatarGroup } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/avatar/avatar.tsx",
+      "story": "packages/ui/src/avatar/avatar.stories.tsx",
+      "exports": [
+        "Avatar",
+        "AvatarGroup"
+      ],
+      "props": [
+        "Avatar: name, src, fallback, size sm|md|lg",
+        "AvatarGroup: max, size sm|md|lg, overflowLabel"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "uses": [],
+      "related": [
+        "badge"
+      ],
+      "covers": [
+        "Avatar",
+        "Avatar Group"
+      ],
+      "source": null
+    },
+    {
+      "name": "badge",
+      "title": "Badge",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Selo curto para contagem, categoria ou situação, com seis tons e ponto opcional. Não é interativo.",
+      "import": "import { Badge } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/badge/badge.tsx",
+      "story": "packages/ui/src/badge/badge.stories.tsx",
+      "exports": [
+        "Badge"
+      ],
+      "props": [
+        "variant: neutral|primary|success|warning|error|info",
+        "dot"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "uses": [],
+      "related": [
+        "tag",
+        "status-indicator"
+      ],
+      "covers": [
+        "Badge"
+      ],
+      "source": null
+    },
+    {
+      "name": "bottom-navigation",
+      "title": "BottomNavigation",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Barra inferior de navegação para aplicação no celular, com 3 a 5 destinos (ícone, rótulo e selo opcional), destino atual marcado e respeito à área segura do aparelho.",
+      "import": "import { BottomNavigation, BottomNavigationItem } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/bottom-navigation/bottom-navigation.tsx",
+      "story": "packages/ui/src/bottom-navigation/bottom-navigation.stories.tsx",
+      "exports": [
+        "BottomNavigation",
+        "BottomNavigationItem"
+      ],
+      "props": [
+        "BottomNavigation: label, position fixed|static",
+        "BottomNavigationItem: href, icon, current, badge, render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "app-shell",
+        "navbar"
+      ],
+      "covers": [
+        "Bottom Navigation"
+      ],
+      "source": null
+    },
+    {
+      "name": "breadcrumbs",
+      "title": "Breadcrumbs",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Trilha de navegação em `nav`/`ol` com a página atual marcada. Em contêiner estreito os itens do meio viram um botão \"…\" que revela o caminho inteiro.",
+      "import": "import { Breadcrumbs, BreadcrumbItem } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/breadcrumbs/breadcrumbs.tsx",
+      "story": "packages/ui/src/breadcrumbs/breadcrumbs.stories.tsx",
+      "exports": [
+        "Breadcrumbs",
+        "BreadcrumbItem"
+      ],
+      "props": [
+        "Breadcrumbs: label, expandLabel, separator",
+        "BreadcrumbItem: href, current, render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "page-header"
+      ],
+      "covers": [
+        "Breadcrumbs"
+      ],
+      "source": null
+    },
+    {
+      "name": "button",
+      "title": "Button",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Botão de ação com variantes, tamanhos, estado de carregamento e versão só com ícone. Vira link com `render`.",
+      "import": "import { Button, IconButton, buttonVariants } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/button/button.tsx",
+      "story": "packages/ui/src/button/button.stories.tsx",
+      "exports": [
+        "Button",
+        "IconButton",
+        "buttonVariants"
+      ],
+      "props": [
+        "variant: primary|secondary|outline|ghost|danger|link",
+        "size: sm|md|lg",
+        "loading",
+        "disabled",
+        "render"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "uses": [],
+      "related": [
+        "dialog",
+        "field"
+      ],
+      "covers": [
+        "Button",
+        "Icon Button"
+      ],
+      "source": null
+    },
+    {
+      "name": "button-group",
+      "title": "Button Group",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "ButtonGroup une botões relacionados num role=\"group\" nomeado, horizontal ou vertical. ToggleButton é o Button de liga e desliga (aria-pressed), controlado ou não.",
+      "import": "import { ButtonGroup, ToggleButton } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/button-group/button-group.tsx",
+      "story": "packages/ui/src/button-group/button-group.stories.tsx",
+      "exports": [
+        "ButtonGroup",
+        "ToggleButton"
+      ],
+      "props": [
+        "ButtonGroup: orientation horizontal|vertical, aria-label",
+        "ToggleButton: pressed, defaultPressed, onPressedChange, mais as props de Button"
+      ],
+      "dependencies": [],
+      "uses": [
+        "button"
+      ],
+      "related": [
+        "button",
+        "tag"
+      ],
+      "covers": [
+        "Button Group",
+        "Toggle Button"
+      ],
+      "source": null
+    },
+    {
+      "name": "card",
+      "title": "Card",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Superfície que agrupa um assunto, montada com cabeçalho, título, descrição, corpo e rodapé de ações. O nível do título muda com `render`.",
+      "import": "import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/card/card.tsx",
+      "story": "packages/ui/src/card/card.stories.tsx",
+      "exports": [
+        "Card",
+        "CardHeader",
+        "CardTitle",
+        "CardDescription",
+        "CardContent",
+        "CardFooter"
+      ],
+      "props": [
+        "CardTitle: render (padrão <h3>)",
+        "todas as partes: className e atributos do elemento"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "separator",
+        "button"
+      ],
+      "covers": [],
+      "source": null
+    },
+    {
+      "name": "checkbox",
+      "title": "Checkbox",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Checkbox nativo estilizado com rótulo (children), descrição e estado misto (`indeterminate`). Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+      "import": "import { Checkbox } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/checkbox/checkbox.tsx",
+      "story": "packages/ui/src/checkbox/checkbox.stories.tsx",
+      "exports": [
+        "Checkbox"
+      ],
+      "props": [
+        "children (rótulo)",
+        "description",
+        "indeterminate",
+        "invalid",
+        "todos os atributos de <input type=checkbox>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "switch",
+        "radio-group"
+      ],
+      "covers": [
+        "Checkbox"
+      ],
+      "source": null
+    },
+    {
+      "name": "combobox",
+      "title": "Combobox",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Seleção com busca: digitar filtra a lista (sem diferenciar acento), setas e Enter escolhem, com estado vazio e botão de limpar. Com `multiple`, as escolhas viram chips removíveis. Guarda o value das opções; com React Hook Form use Controller.",
+      "import": "import { Combobox } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/combobox/combobox.tsx",
+      "story": "packages/ui/src/combobox/combobox.stories.tsx",
+      "exports": [
+        "Combobox"
+      ],
+      "props": [
+        "options: {value, label, disabled}[]",
+        "value / defaultValue / onValueChange (string | null; com multiple, string[])",
+        "multiple",
+        "placeholder",
+        "emptyText",
+        "size: sm|md|lg",
+        "invalid",
+        "name",
+        "disabled",
+        "readOnly",
+        "required",
+        "clearLabel",
+        "toggleLabel",
+        "selectedLabel",
+        "removeLabel"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "select",
+        "search-input",
+        "field"
+      ],
+      "covers": [
+        "Combobox",
+        "Multi Select"
+      ],
+      "source": null
+    },
+    {
+      "name": "context-menu",
+      "title": "Context Menu",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Menu de contexto aberto por clique direito, toque longo ou teclado (tecla de menu, Shift+F10), na posição do ponteiro. Os itens são os mesmos do Menu.",
+      "import": "import { ContextMenu, ContextMenuTrigger, ContextMenuContent, ContextMenuItem, ContextMenuLinkItem, ContextMenuCheckboxItem, ContextMenuRadioGroup, ContextMenuRadioItem, ContextMenuGroup, ContextMenuLabel, ContextMenuSeparator, ContextMenuShortcut } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/context-menu/context-menu.tsx",
+      "story": "packages/ui/src/context-menu/context-menu.stories.tsx",
+      "exports": [
+        "ContextMenu",
+        "ContextMenuTrigger",
+        "ContextMenuContent",
+        "ContextMenuItem",
+        "ContextMenuLinkItem",
+        "ContextMenuCheckboxItem",
+        "ContextMenuRadioGroup",
+        "ContextMenuRadioItem",
+        "ContextMenuGroup",
+        "ContextMenuLabel",
+        "ContextMenuSeparator",
+        "ContextMenuShortcut"
+      ],
+      "props": [
+        "ContextMenu: open, defaultOpen, onOpenChange, disabled",
+        "ContextMenuTrigger: render, tabIndex",
+        "ContextMenuItem: variant default|danger, inset, disabled, closeOnClick, onClick",
+        "ContextMenuCheckboxItem: checked, defaultChecked, onCheckedChange",
+        "ContextMenuRadioGroup: value, defaultValue, onValueChange"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "menu"
+      ],
+      "related": [
+        "menu"
+      ],
+      "covers": [
+        "Context Menu"
+      ],
+      "source": null
+    },
+    {
+      "name": "dashboard-grid",
+      "title": "DashboardGrid",
+      "category": "dashboards",
+      "status": "estavel",
+      "description": "Grade responsiva de cartões: 1 coluna no celular, 2 no tamanho médio e `columns` quando há espaço, pela largura do contêiner. Cada item define quantas colunas e linhas ocupa.",
+      "import": "import { DashboardGrid, DashboardGridItem } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/dashboard-grid/dashboard-grid.tsx",
+      "story": "packages/ui/src/dashboard-grid/dashboard-grid.stories.tsx",
+      "exports": [
+        "DashboardGrid",
+        "DashboardGridItem"
+      ],
+      "props": [
+        "DashboardGrid: columns",
+        "DashboardGridItem: colSpan (número ou full), rowSpan"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "stat-card",
+        "sparkline"
+      ],
+      "covers": [
+        "Dashboard Grid"
+      ],
+      "source": null
+    },
+    {
+      "name": "data-table",
+      "title": "DataTable",
+      "category": "tabelas",
+      "status": "estavel",
+      "description": "Tabela de dados com busca, ordenação, paginação, seleção, ações em lote e estados de carregando, vazio e erro. Funciona no cliente ou no modo servidor (`manual`), sem conhecer API nem permissão.",
+      "import": "import { DataTable } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/data-table/data-table.tsx",
+      "story": "packages/ui/src/data-table/data-table.stories.tsx",
+      "exports": [
+        "DataTable"
+      ],
+      "props": [
+        "label",
+        "data",
+        "columns: {id, header, accessor, cell, sortable, searchable, align}",
+        "getRowId",
+        "searchable / search / onSearchChange",
+        "sorting / onSortingChange",
+        "pageSize / pageSizeOptions / pagination / onPaginationChange",
+        "manual + rowCount (modo servidor)",
+        "selectable / selection / onSelectionChange / bulkActions",
+        "loading",
+        "error",
+        "empty",
+        "toolbar",
+        "labels"
+      ],
+      "dependencies": [
+        "@tanstack/react-table"
+      ],
+      "uses": [
+        "table",
+        "pagination",
+        "input"
+      ],
+      "related": [
+        "table",
+        "pagination"
+      ],
+      "covers": [
+        "Data Table",
+        "Sortable Table",
+        "Searchable Table",
+        "Selectable Rows",
+        "Bulk Actions",
+        "Server-Side Pagination",
+        "Table Toolbar",
+        "Table Loading State",
+        "Table Empty State",
+        "Table Error State"
+      ],
+      "source": null
+    },
+    {
+      "name": "dialog",
+      "title": "Dialog",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Modal com foco preso, Esc para fechar, devolução do foco, corpo rolável e rodapé de ações que empilha no celular.",
+      "import": "import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, DialogBody, DialogFooter, DialogClose } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/dialog/dialog.tsx",
+      "story": "packages/ui/src/dialog/dialog.stories.tsx",
+      "exports": [
+        "Dialog",
+        "DialogTrigger",
+        "DialogContent",
+        "DialogTitle",
+        "DialogDescription",
+        "DialogBody",
+        "DialogFooter",
+        "DialogClose"
+      ],
+      "props": [
+        "Dialog: open, defaultOpen, onOpenChange",
+        "DialogContent: size sm|md|lg, closeLabel",
+        "DialogTrigger/DialogClose: render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "button"
+      ],
+      "covers": [
+        "Dialog"
+      ],
+      "source": null
+    },
+    {
+      "name": "drawer",
+      "title": "Drawer",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Painel que sai da direita, da esquerda ou de baixo (folha inferior no celular), com título, corpo rolável e rodapé. Foco preso, Esc, clique fora e arrasto para fechar.",
+      "import": "import { Drawer, DrawerTrigger, DrawerContent, DrawerTitle, DrawerDescription, DrawerBody, DrawerFooter, DrawerClose } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/drawer/drawer.tsx",
+      "story": "packages/ui/src/drawer/drawer.stories.tsx",
+      "exports": [
+        "Drawer",
+        "DrawerTrigger",
+        "DrawerContent",
+        "DrawerTitle",
+        "DrawerDescription",
+        "DrawerBody",
+        "DrawerFooter",
+        "DrawerClose"
+      ],
+      "props": [
+        "Drawer: side right|left|bottom, open, defaultOpen, onOpenChange, modal",
+        "DrawerContent: size sm|md|lg, closeLabel",
+        "DrawerTrigger/DrawerClose: render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "dialog",
+        "button"
+      ],
+      "covers": [
+        "Drawer",
+        "Sheet"
+      ],
+      "source": null
+    },
+    {
+      "name": "empty-state",
+      "title": "Empty State",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Estados de tela inteira ou de lista: EmptyState (ícone, título, descrição, ação), ErrorState (role=\"alert\" com tentar de novo) e LoadingState (spinner e texto em role=\"status\").",
+      "import": "import { EmptyState, ErrorState, LoadingState } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/empty-state/empty-state.tsx",
+      "story": "packages/ui/src/empty-state/empty-state.stories.tsx",
+      "exports": [
+        "EmptyState",
+        "ErrorState",
+        "LoadingState"
+      ],
+      "props": [
+        "EmptyState: icon, title, description, action",
+        "ErrorState: title, description, onRetry, retryLabel, icon, action",
+        "LoadingState: label"
+      ],
+      "dependencies": [],
+      "uses": [
+        "button",
+        "spinner"
+      ],
+      "related": [
+        "alert",
+        "skeleton"
+      ],
+      "covers": [
+        "Empty State",
+        "Error State",
+        "Loading State"
+      ],
+      "source": null
+    },
+    {
+      "name": "field",
+      "title": "Field",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Liga label, texto de ajuda e mensagem de erro a um controle (id, aria-describedby, aria-invalid). Recebe o erro do React Hook Form; não valida nada.",
+      "import": "import { Field, useFieldControl } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/field/field.tsx",
+      "story": "packages/ui/src/field/field.stories.tsx",
+      "exports": [
+        "Field",
+        "useFieldControl"
+      ],
+      "props": [
+        "label",
+        "description",
+        "error",
+        "required",
+        "disabled",
+        "hideLabel"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "input"
+      ],
+      "covers": [
+        "Form Field",
+        "Validation Message"
+      ],
+      "source": null
+    },
+    {
+      "name": "field-group",
+      "title": "FieldGroup",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Agrupa campos relacionados em um fieldset com legend, descrição e grade responsiva de até 4 colunas, que responde à largura do próprio grupo (container query). `disabled` desabilita os campos de dentro.",
+      "import": "import { FieldGroup } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/field-group/field-group.tsx",
+      "story": "packages/ui/src/field-group/field-group.stories.tsx",
+      "exports": [
+        "FieldGroup"
+      ],
+      "props": [
+        "legend",
+        "hideLegend",
+        "description",
+        "columns: 1|2|3|4",
+        "disabled",
+        "todos os atributos de <fieldset>"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "field",
+        "radio-group"
+      ],
+      "covers": [
+        "Field Group"
+      ],
+      "source": null
+    },
+    {
+      "name": "file-upload",
+      "title": "FileUpload",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Seleção de arquivos por clique, teclado ou arrastar e soltar, com lista dos escolhidos e botão de remover. Respeita accept e multiple e avisa o que recusou. Não envia nada: devolve os File; com React Hook Form use Controller.",
+      "import": "import { FileUpload } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/file-upload/file-upload.tsx",
+      "story": "packages/ui/src/file-upload/file-upload.stories.tsx",
+      "exports": [
+        "FileUpload"
+      ],
+      "props": [
+        "value / onValueChange (File[])",
+        "onReject",
+        "accept",
+        "multiple",
+        "prompt",
+        "hint",
+        "invalid",
+        "disabled",
+        "listLabel",
+        "removeLabel"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field"
+      ],
+      "covers": [
+        "File Upload",
+        "Dropzone"
+      ],
+      "source": null
+    },
+    {
+      "name": "hover-card",
+      "title": "Hover Card",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Cartão de prévia de um link, que aparece ao passar o mouse ou focar pelo teclado. Complemento visual: não entra na leitura de tela nem abre por toque.",
+      "import": "import { HoverCard, HoverCardTrigger, HoverCardContent } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/hover-card/hover-card.tsx",
+      "story": "packages/ui/src/hover-card/hover-card.stories.tsx",
+      "exports": [
+        "HoverCard",
+        "HoverCardTrigger",
+        "HoverCardContent"
+      ],
+      "props": [
+        "HoverCard: open, defaultOpen, onOpenChange",
+        "HoverCardTrigger: href, delay, closeDelay, render",
+        "HoverCardContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "popover",
+        "tooltip"
+      ],
+      "covers": [
+        "Hover Card"
+      ],
+      "source": null
+    },
+    {
+      "name": "input",
+      "title": "Input",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Campo de texto nativo com tamanhos e estados (hover, foco, inválido, somente leitura, desabilitado). Liga-se sozinho ao Field em volta.",
+      "import": "import { Input, inputClasses, inputSizes } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/input/input.tsx",
+      "story": "packages/ui/src/input/input.stories.tsx",
+      "exports": [
+        "Input",
+        "inputClasses",
+        "inputSizes"
+      ],
+      "props": [
+        "size: sm|md|lg",
+        "invalid",
+        "todos os atributos de <input>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field"
+      ],
+      "covers": [
+        "Input"
+      ],
+      "source": null
+    },
+    {
+      "name": "link",
+      "title": "Link",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Link de texto sempre sublinhado. Com `external` abre em nova aba, mostra ícone e avisa o leitor de tela. Vira o link do roteador com `render`.",
+      "import": "import { Link } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/link/link.tsx",
+      "story": "packages/ui/src/link/link.stories.tsx",
+      "exports": [
+        "Link"
+      ],
+      "props": [
+        "external",
+        "externalLabel",
+        "render",
+        "todos os atributos de <a>"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "button"
+      ],
+      "covers": [
+        "Link"
+      ],
+      "source": null
+    },
+    {
+      "name": "menu",
+      "title": "Menu",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Menu suspenso com itens, links, separador, rótulo de grupo, itens de checkbox e radio, item destrutivo e atalho à direita. Navegação por setas e letras.",
+      "import": "import { Menu, MenuTrigger, MenuContent, MenuItem, MenuLinkItem, MenuCheckboxItem, MenuRadioGroup, MenuRadioItem, MenuGroup, MenuLabel, MenuSeparator, MenuShortcut, menuPopupClass } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/menu/menu.tsx",
+      "story": "packages/ui/src/menu/menu.stories.tsx",
+      "exports": [
+        "Menu",
+        "MenuTrigger",
+        "MenuContent",
+        "MenuItem",
+        "MenuLinkItem",
+        "MenuCheckboxItem",
+        "MenuRadioGroup",
+        "MenuRadioItem",
+        "MenuGroup",
+        "MenuLabel",
+        "MenuSeparator",
+        "MenuShortcut",
+        "menuPopupClass"
+      ],
+      "props": [
+        "Menu: open, defaultOpen, onOpenChange, modal",
+        "MenuTrigger: render, disabled",
+        "MenuContent: side top|bottom|left|right, align start|center|end, sideOffset",
+        "MenuItem: variant default|danger, inset, disabled, closeOnClick, onClick",
+        "MenuLinkItem: href, render, inset",
+        "MenuCheckboxItem: checked, defaultChecked, onCheckedChange",
+        "MenuRadioGroup: value, defaultValue, onValueChange",
+        "MenuRadioItem: value",
+        "MenuLabel: inset"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "context-menu",
+        "popover",
+        "button"
+      ],
+      "covers": [
+        "Dropdown Menu"
+      ],
+      "source": null
+    },
+    {
+      "name": "navbar",
+      "title": "Navbar",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Barra de site institucional com logo, links e ação. No celular os links e a ação ficam atrás de um botão de menu; Esc fecha e devolve o foco. Links aceitam o Link do roteador por `render`.",
+      "import": "import { Navbar, NavbarLink } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/navbar/navbar.tsx",
+      "story": "packages/ui/src/navbar/navbar.stories.tsx",
+      "exports": [
+        "Navbar",
+        "NavbarLink"
+      ],
+      "props": [
+        "Navbar: logo, action, label, menuLabel, sticky",
+        "NavbarLink: href, current, render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "button"
+      ],
+      "related": [
+        "app-shell",
+        "bottom-navigation"
+      ],
+      "covers": [
+        "Navbar"
+      ],
+      "source": null
+    },
+    {
+      "name": "number-input",
+      "title": "NumberInput",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Campo numérico com botões de mais e menos, setas do teclado, mínimo, máximo, passo e formatação por idioma. Devolve number (ou null); com React Hook Form use Controller.",
+      "import": "import { NumberInput } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/number-input/number-input.tsx",
+      "story": "packages/ui/src/number-input/number-input.stories.tsx",
+      "exports": [
+        "NumberInput"
+      ],
+      "props": [
+        "value / defaultValue / onValueChange (number | null)",
+        "min",
+        "max",
+        "step",
+        "format (Intl.NumberFormatOptions)",
+        "locale",
+        "size: sm|md|lg",
+        "invalid",
+        "incrementLabel",
+        "decrementLabel",
+        "name, disabled, readOnly, required e demais atributos de <input>"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "input",
+        "field"
+      ],
+      "related": [
+        "input",
+        "slider",
+        "field"
+      ],
+      "covers": [
+        "Number Input"
+      ],
+      "source": null
+    },
+    {
+      "name": "otp-input",
+      "title": "OtpInput",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Código de verificação em casas separadas: avança ao digitar, aceita colar o código inteiro, navega por setas e pede o preenchimento automático do SMS (autocomplete one-time-code). Não confere o código; com React Hook Form use Controller.",
+      "import": "import { OtpInput } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/otp-input/otp-input.tsx",
+      "story": "packages/ui/src/otp-input/otp-input.stories.tsx",
+      "exports": [
+        "OtpInput"
+      ],
+      "props": [
+        "length (padrão 6)",
+        "value / defaultValue / onValueChange",
+        "onValueComplete",
+        "validationType: numeric|alpha|alphanumeric|none",
+        "mask",
+        "autoSubmit",
+        "name",
+        "disabled",
+        "readOnly",
+        "required",
+        "invalid",
+        "size: md|lg",
+        "slotLabel"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "input"
+      ],
+      "covers": [
+        "OTP Input"
+      ],
+      "source": null
+    },
+    {
+      "name": "page-header",
+      "title": "PageHeader",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Cabeçalho de página (trilha, título, descrição, ações) e cabeçalho de seção. As ações descem para a linha de baixo quando o espaço é estreito.",
+      "import": "import { PageHeader, SectionHeader } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/page-header/page-header.tsx",
+      "story": "packages/ui/src/page-header/page-header.stories.tsx",
+      "exports": [
+        "PageHeader",
+        "SectionHeader"
+      ],
+      "props": [
+        "PageHeader: title, description, breadcrumbs, actions, as h1..h6",
+        "SectionHeader: title, description, actions, as h1..h6"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "breadcrumbs",
+        "action-bar"
+      ],
+      "covers": [
+        "Page Header",
+        "Section Header"
+      ],
+      "source": null
+    },
+    {
+      "name": "pagination",
+      "title": "Pagination",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Navegação entre páginas com anterior, próxima, números e reticências. No celular mostra só anterior, atual e próxima.",
+      "import": "import { Pagination, pageRange } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/pagination/pagination.tsx",
+      "story": "packages/ui/src/pagination/pagination.stories.tsx",
+      "exports": [
+        "Pagination",
+        "pageRange"
+      ],
+      "props": [
+        "page (começa em 1)",
+        "pageCount",
+        "onPageChange",
+        "siblings",
+        "labels"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "data-table"
+      ],
+      "covers": [
+        "Pagination"
+      ],
+      "source": null
+    },
+    {
+      "name": "password-input",
+      "title": "PasswordInput",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Campo de senha com botão de mostrar e ocultar (aria-pressed e nome que muda). Não mede força nem valida; liga-se ao Field em volta.",
+      "import": "import { PasswordInput } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/password-input/password-input.tsx",
+      "story": "packages/ui/src/password-input/password-input.stories.tsx",
+      "exports": [
+        "PasswordInput"
+      ],
+      "props": [
+        "showLabel",
+        "hideLabel",
+        "size: sm|md|lg",
+        "invalid",
+        "todos os atributos de <input>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "input",
+        "field"
+      ],
+      "related": [
+        "input",
+        "field"
+      ],
+      "covers": [
+        "Password Input"
+      ],
+      "source": null
+    },
+    {
+      "name": "popover",
+      "title": "Popover",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Painel flutuante ancorado a um gatilho, com conteúdo interativo, título e seta opcionais. Fecha com Esc ou clique fora e devolve o foco.",
+      "import": "import { Popover, PopoverTrigger, PopoverContent, PopoverTitle, PopoverDescription, PopoverClose } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/popover/popover.tsx",
+      "story": "packages/ui/src/popover/popover.stories.tsx",
+      "exports": [
+        "Popover",
+        "PopoverTrigger",
+        "PopoverContent",
+        "PopoverTitle",
+        "PopoverDescription",
+        "PopoverClose"
+      ],
+      "props": [
+        "Popover: open, defaultOpen, onOpenChange, modal",
+        "PopoverTrigger: render, openOnHover, delay",
+        "PopoverContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow",
+        "PopoverClose: render"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "tooltip",
+        "hover-card",
+        "menu",
+        "dialog"
+      ],
+      "covers": [
+        "Popover"
+      ],
+      "source": null
+    },
+    {
+      "name": "progress",
+      "title": "Progress",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Barra de progresso sobre o <progress> nativo, determinada ou indeterminada, com rótulo e valor em texto. CircularProgress é a versão em anel (SVG).",
+      "import": "import { Progress, CircularProgress } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/progress/progress.tsx",
+      "story": "packages/ui/src/progress/progress.stories.tsx",
+      "exports": [
+        "Progress",
+        "CircularProgress"
+      ],
+      "props": [
+        "value (sem valor = indeterminado)",
+        "max",
+        "showValue",
+        "formatValue",
+        "Progress: label",
+        "CircularProgress: size sm|md|lg"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "spinner",
+        "skeleton"
+      ],
+      "covers": [
+        "Progress",
+        "Circular Progress"
+      ],
+      "source": null
+    },
+    {
+      "name": "radio-group",
+      "title": "RadioGroup",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Grupo de opções exclusivas com radios nativos: fieldset com legend, ajuda e erro, orientação vertical ou horizontal. Funciona com `register` do React Hook Form em cada Radio ou controlado por `value`.",
+      "import": "import { RadioGroup, Radio } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/radio-group/radio-group.tsx",
+      "story": "packages/ui/src/radio-group/radio-group.stories.tsx",
+      "exports": [
+        "RadioGroup",
+        "Radio"
+      ],
+      "props": [
+        "RadioGroup: legend, hideLegend, description, error, orientation vertical|horizontal, name, value, defaultValue, onValueChange, required, disabled",
+        "Radio: value, children (rótulo), description, todos os atributos de <input type=radio>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "checkbox",
+        "select"
+      ],
+      "covers": [
+        "Radio Group"
+      ],
+      "source": null
+    },
+    {
+      "name": "scroll-area",
+      "title": "Scroll Area",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Área de rolagem com rolagem nativa (roda, toque, teclado) e barra estilizada, vertical, horizontal ou ambas, que aparece ao passar o mouse ou rolar.",
+      "import": "import { ScrollArea } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/scroll-area/scroll-area.tsx",
+      "story": "packages/ui/src/scroll-area/scroll-area.stories.tsx",
+      "exports": [
+        "ScrollArea"
+      ],
+      "props": [
+        "orientation: vertical|horizontal|both",
+        "label",
+        "viewportRef",
+        "className/style para a altura"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "dialog",
+        "drawer"
+      ],
+      "covers": [
+        "Scroll Area"
+      ],
+      "source": null
+    },
+    {
+      "name": "search-input",
+      "title": "SearchInput",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Campo de busca (<input type=\"search\">) com lupa e botão de limpar nomeado, que só aparece quando há texto. Devolve o texto pelo onChange; não filtra nem busca nada.",
+      "import": "import { SearchInput } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/search-input/search-input.tsx",
+      "story": "packages/ui/src/search-input/search-input.stories.tsx",
+      "exports": [
+        "SearchInput"
+      ],
+      "props": [
+        "clearLabel",
+        "onClear",
+        "size: sm|md|lg",
+        "invalid",
+        "todos os atributos de <input>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "input",
+        "field"
+      ],
+      "related": [
+        "input",
+        "combobox"
+      ],
+      "covers": [
+        "Search Input"
+      ],
+      "source": null
+    },
+    {
+      "name": "select",
+      "title": "Select",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Select nativo estilizado com placeholder, seta e tamanhos. Usa <option> e <optgroup> comuns, abre o seletor do sistema no celular e funciona com `register` do React Hook Form.",
+      "import": "import { Select } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/select/select.tsx",
+      "story": "packages/ui/src/select/select.stories.tsx",
+      "exports": [
+        "Select"
+      ],
+      "props": [
+        "placeholder",
+        "size: sm|md|lg",
+        "invalid",
+        "todos os atributos de <select> (menos multiple)"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "combobox",
+        "radio-group"
+      ],
+      "covers": [
+        "Select"
+      ],
+      "source": null
+    },
+    {
+      "name": "separator",
+      "title": "Separator",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Linha divisória horizontal ou vertical, com rótulo central opcional. Sem rótulo é um <hr> nativo.",
+      "import": "import { Separator } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/separator/separator.tsx",
+      "story": "packages/ui/src/separator/separator.stories.tsx",
+      "exports": [
+        "Separator"
+      ],
+      "props": [
+        "orientation: horizontal|vertical",
+        "label"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "card"
+      ],
+      "covers": [
+        "Separator",
+        "Divider"
+      ],
+      "source": null
+    },
+    {
+      "name": "skeleton",
+      "title": "Skeleton",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Marcador de conteúdo carregando em forma de linha, círculo ou bloco. O pulso usa os tokens de duração e para com prefers-reduced-motion.",
+      "import": "import { Skeleton } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/skeleton/skeleton.tsx",
+      "story": "packages/ui/src/skeleton/skeleton.stories.tsx",
+      "exports": [
+        "Skeleton"
+      ],
+      "props": [
+        "shape: line|circle|block",
+        "width",
+        "height"
+      ],
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "uses": [],
+      "related": [
+        "spinner",
+        "empty-state"
+      ],
+      "covers": [
+        "Skeleton"
+      ],
+      "source": null
+    },
+    {
+      "name": "slider",
+      "title": "Slider",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Controle deslizante de valor único ou de intervalo com dois polegares (passe [início, fim]). Teclado, mínimo, máximo, passo, valor formatado e envio nativo pelo name. Com React Hook Form use Controller.",
+      "import": "import { Slider } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/slider/slider.tsx",
+      "story": "packages/ui/src/slider/slider.stories.tsx",
+      "exports": [
+        "Slider"
+      ],
+      "props": [
+        "value / defaultValue (number ou [início, fim])",
+        "onValueChange",
+        "onValueCommitted",
+        "min",
+        "max",
+        "step",
+        "minStepsBetweenValues",
+        "name",
+        "disabled",
+        "invalid",
+        "showValue",
+        "format (Intl.NumberFormatOptions)",
+        "locale",
+        "thumbLabels"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "number-input",
+        "field"
+      ],
+      "covers": [
+        "Slider",
+        "Range Slider"
+      ],
+      "source": null
+    },
+    {
+      "name": "sparkline",
+      "title": "Sparkline",
+      "category": "dashboards",
+      "status": "estavel",
+      "description": "Mini gráfico de linha em SVG puro, sem biblioteca, com descrição acessível obrigatória e área preenchida opcional. Ocupa a largura do contêiner.",
+      "import": "import { Sparkline, sparklinePoints } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/sparkline/sparkline.tsx",
+      "story": "packages/ui/src/sparkline/sparkline.stories.tsx",
+      "exports": [
+        "Sparkline",
+        "sparklinePoints"
+      ],
+      "props": [
+        "data: number[]",
+        "label (descrição acessível, obrigatória)",
+        "area"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "stat-card"
+      ],
+      "covers": [
+        "Sparkline"
+      ],
+      "source": null
+    },
+    {
+      "name": "spinner",
+      "title": "Spinner",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Indicador de carregamento sem prazo conhecido: role=\"status\" com rótulo para leitor de tela, em três tamanhos.",
+      "import": "import { Spinner } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/spinner/spinner.tsx",
+      "story": "packages/ui/src/spinner/spinner.stories.tsx",
+      "exports": [
+        "Spinner"
+      ],
+      "props": [
+        "size: sm|md|lg",
+        "label"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "progress",
+        "skeleton",
+        "empty-state"
+      ],
+      "covers": [
+        "Spinner"
+      ],
+      "source": null
+    },
+    {
+      "name": "stat-card",
+      "title": "StatCard",
+      "category": "dashboards",
+      "status": "estavel",
+      "description": "Cartão de indicador com rótulo, valor, variação (seta, sinal e cor), texto de comparação, slot para gráfico pequeno e estado de carregando. O `TrendIndicator` também funciona sozinho.",
+      "import": "import { StatCard, TrendIndicator } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/stat-card/stat-card.tsx",
+      "story": "packages/ui/src/stat-card/stat-card.stories.tsx",
+      "exports": [
+        "StatCard",
+        "TrendIndicator"
+      ],
+      "props": [
+        "StatCard: label, value, trend, comparison, chart, icon, loading, loadingLabel",
+        "TrendIndicator: value (pontos percentuais), invert, format, labels"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "sparkline",
+        "dashboard-grid"
+      ],
+      "covers": [
+        "KPI Card",
+        "Metric Card",
+        "Stat Card",
+        "Trend Indicator"
+      ],
+      "source": null
+    },
+    {
+      "name": "status-indicator",
+      "title": "Status Indicator",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Ponto e texto para a situação de um registro (ativo, pendente, inativo, erro). Cada estado tem forma própria além da cor, e o texto está sempre visível.",
+      "import": "import { StatusIndicator } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/status-indicator/status-indicator.tsx",
+      "story": "packages/ui/src/status-indicator/status-indicator.stories.tsx",
+      "exports": [
+        "StatusIndicator"
+      ],
+      "props": [
+        "status: active|pending|inactive|error",
+        "children (texto do estado)"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "badge"
+      ],
+      "covers": [
+        "Status Indicator"
+      ],
+      "source": null
+    },
+    {
+      "name": "stepper",
+      "title": "Stepper",
+      "category": "navegacao",
+      "status": "estavel",
+      "description": "Etapas de um fluxo, na horizontal ou na vertical, com estado concluída, atual e pendente mostrado por ícone, número e texto para leitor de tela. Etapas concluídas podem virar botões para voltar.",
+      "import": "import { Stepper } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/stepper/stepper.tsx",
+      "story": "packages/ui/src/stepper/stepper.stories.tsx",
+      "exports": [
+        "Stepper"
+      ],
+      "props": [
+        "steps: {label, description}",
+        "current (começa em 0)",
+        "orientation: horizontal|vertical",
+        "onStepClick",
+        "labels"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "breadcrumbs",
+        "timeline"
+      ],
+      "covers": [
+        "Stepper"
+      ],
+      "source": null
+    },
+    {
+      "name": "switch",
+      "title": "Switch",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Chave liga/desliga: checkbox nativo com role=\"switch\", rótulo (children) e descrição. Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+      "import": "import { Switch } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/switch/switch.tsx",
+      "story": "packages/ui/src/switch/switch.stories.tsx",
+      "exports": [
+        "Switch"
+      ],
+      "props": [
+        "children (rótulo)",
+        "description",
+        "invalid",
+        "todos os atributos de <input type=checkbox>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "checkbox"
+      ],
+      "covers": [
+        "Switch"
+      ],
+      "source": null
+    },
+    {
+      "name": "table",
+      "title": "Table",
+      "category": "tabelas",
+      "status": "estavel",
+      "description": "Tabela HTML semântica com rolagem horizontal própria, cabeçalho fixo opcional, zebra e alinhamento numérico. Base da DataTable.",
+      "import": "import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/table/table.tsx",
+      "story": "packages/ui/src/table/table.stories.tsx",
+      "exports": [
+        "Table",
+        "TableHeader",
+        "TableBody",
+        "TableRow",
+        "TableHead",
+        "TableCell"
+      ],
+      "props": [
+        "Table: label, striped, stickyHeader, wrapperProps",
+        "TableHead/TableCell: align start|end"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "data-table"
+      ],
+      "covers": [
+        "Basic Table"
+      ],
+      "source": null
+    },
+    {
+      "name": "tabs",
+      "title": "Tabs",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Abas com lista, gatilhos, painéis e indicador deslizante, na horizontal (rola de lado no celular) ou na vertical. Navegação por setas.",
+      "import": "import { Tabs, TabsList, TabsTrigger, TabsContent } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/tabs/tabs.tsx",
+      "story": "packages/ui/src/tabs/tabs.stories.tsx",
+      "exports": [
+        "Tabs",
+        "TabsList",
+        "TabsTrigger",
+        "TabsContent"
+      ],
+      "props": [
+        "Tabs: value, defaultValue, onValueChange, orientation horizontal|vertical",
+        "TabsList: indicator, activateOnFocus, loopFocus",
+        "TabsTrigger: value, disabled",
+        "TabsContent: value, keepMounted"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "accordion"
+      ],
+      "covers": [
+        "Tabs"
+      ],
+      "source": null
+    },
+    {
+      "name": "tag",
+      "title": "Tag",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Tag é um rótulo estático; Chip é o rótulo interativo, removível (botão de remover nomeado) e/ou selecionável (aria-pressed).",
+      "import": "import { Tag, Chip } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/tag/tag.tsx",
+      "story": "packages/ui/src/tag/tag.stories.tsx",
+      "exports": [
+        "Tag",
+        "Chip"
+      ],
+      "props": [
+        "Tag: size sm|md",
+        "Chip: onRemove, removeLabel, selected, defaultSelected, onSelectedChange, disabled"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "badge"
+      ],
+      "covers": [
+        "Tag",
+        "Chip"
+      ],
+      "source": null
+    },
+    {
+      "name": "textarea",
+      "title": "Textarea",
+      "category": "formularios",
+      "status": "estavel",
+      "description": "Campo de texto longo nativo com os mesmos estados do Input e altura automática opcional (`autoResize`). Liga-se sozinho ao Field em volta.",
+      "import": "import { Textarea } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/textarea/textarea.tsx",
+      "story": "packages/ui/src/textarea/textarea.stories.tsx",
+      "exports": [
+        "Textarea"
+      ],
+      "props": [
+        "autoResize",
+        "invalid",
+        "rows",
+        "todos os atributos de <textarea>"
+      ],
+      "dependencies": [],
+      "uses": [
+        "field"
+      ],
+      "related": [
+        "field",
+        "input"
+      ],
+      "covers": [
+        "Textarea"
+      ],
+      "source": null
+    },
+    {
+      "name": "timeline",
+      "title": "Timeline",
+      "category": "workflows",
+      "status": "estavel",
+      "description": "Linha do tempo vertical de eventos em lista ordenada: marcador com ícone, avatar ou ponto, título, horário e descrição. Serve de histórico de um registro e de feed de atividades.",
+      "import": "import { Timeline, TimelineItem } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/timeline/timeline.tsx",
+      "story": "packages/ui/src/timeline/timeline.stories.tsx",
+      "exports": [
+        "Timeline",
+        "TimelineItem"
+      ],
+      "props": [
+        "TimelineItem: title, time, dateTime, icon, tone neutral|success|warning|error|info"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "stepper"
+      ],
+      "covers": [
+        "Timeline",
+        "Activity Feed"
+      ],
+      "source": null
+    },
+    {
+      "name": "toast",
+      "title": "Toast",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Notificações disparadas por função (`toast`, `toast.success`, `toast.error`, com ação, com promise), em pilha recolhida que abre no hover ou foco, com dispensa por X, arrasto ou tempo, numa região aria-live.",
+      "import": "import { ToastProvider, toast } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/toast/toast.tsx",
+      "story": "packages/ui/src/toast/toast.stories.tsx",
+      "exports": [
+        "ToastProvider",
+        "toast"
+      ],
+      "props": [
+        "ToastProvider: position top|bottom-left|center|right, limit, duration, label, closeLabel",
+        "toast(title, { description, action: { label, onClick }, duration, id, onClose })",
+        "toast.success | error | warning | info | promise | dismiss"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [
+        "button"
+      ],
+      "related": [
+        "alert-dialog",
+        "button"
+      ],
+      "covers": [
+        "Toast",
+        "Sonner-style Notifications"
+      ],
+      "source": null
+    },
+    {
+      "name": "tooltip",
+      "title": "Tooltip",
+      "category": "fundamentais",
+      "status": "estavel",
+      "description": "Rótulo visual que aparece ao passar o mouse ou focar pelo teclado, com provider de atraso, posição e seta. Não abre por toque.",
+      "import": "import { TooltipProvider, Tooltip, TooltipTrigger, TooltipContent } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/tooltip/tooltip.tsx",
+      "story": "packages/ui/src/tooltip/tooltip.stories.tsx",
+      "exports": [
+        "TooltipProvider",
+        "Tooltip",
+        "TooltipTrigger",
+        "TooltipContent"
+      ],
+      "props": [
+        "TooltipProvider: delay, closeDelay, timeout",
+        "Tooltip: open, defaultOpen, onOpenChange, disabled",
+        "TooltipTrigger: render, delay, closeDelay",
+        "TooltipContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow"
+      ],
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "uses": [],
+      "related": [
+        "popover",
+        "hover-card",
+        "button"
+      ],
+      "covers": [
+        "Tooltip"
+      ],
+      "source": null
+    }
+  ],
+  "planned": {
+    "fundamentais": [],
+    "formularios": [
+      "Currency Input",
+      "Phone Input",
+      "Masked Input",
+      "Autocomplete",
+      "Command Menu",
+      "Date Picker",
+      "Date Range Picker",
+      "Time Picker",
+      "DateTime Picker",
+      "Calendar",
+      "Image Upload",
+      "Rich Text Editor",
+      "Color Picker",
+      "Tag Input",
+      "Multi-Step Form",
+      "Form Wizard",
+      "Dynamic Field Array",
+      "Form Summary"
+    ],
+    "navegacao": [
+      "Mega Menu",
+      "Navigation Menu",
+      "User Menu",
+      "Command Palette",
+      "Section Layout",
+      "Split View",
+      "Resizable Panels",
+      "Responsive Container",
+      "Filter Toolbar",
+      "Floating Action Button"
+    ],
+    "tabelas": [
+      "Advanced Data Grid",
+      "Filterable Table",
+      "Column Visibility",
+      "Column Resizing",
+      "Column Pinning",
+      "Column Ordering",
+      "Row Expansion",
+      "Grouped Rows",
+      "Editable Cells",
+      "Virtualized Table",
+      "Export Controls",
+      "Responsive Data List"
+    ],
+    "dashboards": [
+      "Comparison Card",
+      "Chart Container",
+      "Chart Legend",
+      "Chart Tooltip",
+      "Line Chart",
+      "Bar Chart",
+      "Area Chart",
+      "Pie Chart",
+      "Donut Chart",
+      "Scatter Chart",
+      "Funnel Chart",
+      "Heatmap",
+      "Progress Ring",
+      "Gauge",
+      "Goal Progress",
+      "Ranking List",
+      "Top Performers",
+      "Activity Timeline",
+      "Date Range Filter",
+      "Dashboard Filters",
+      "Drilldown Pattern",
+      "Data Freshness Indicator",
+      "No Data State"
+    ],
+    "workflows": [
+      "Kanban Board",
+      "Kanban Column",
+      "Task Card",
+      "Task Detail Panel",
+      "Task Assignment",
+      "Priority Indicator",
+      "Status Selector",
+      "Due Date Indicator",
+      "Checklist",
+      "Subtasks",
+      "Comments Thread",
+      "Workflow Steps",
+      "Approval Card",
+      "Approval Flow",
+      "Drag-and-Drop List",
+      "Swimlane Board",
+      "Task Filters",
+      "Task Summary"
+    ],
+    "calendarios": [
+      "Monthly Calendar",
+      "Weekly Calendar",
+      "Daily Calendar",
+      "Agenda View",
+      "Event Card",
+      "Event Details",
+      "Booking Calendar",
+      "Resource Availability",
+      "Time Slot Picker",
+      "Schedule Grid",
+      "Recurrence Editor",
+      "Date Conflict Indicator",
+      "Scheduling Wizard",
+      "Resource Selector",
+      "Booking Summary"
+    ],
+    "comercial": [
+      "Product Card",
+      "Product Grid",
+      "Product Gallery",
+      "Product Details",
+      "Price Display",
+      "Stock Badge",
+      "Quantity Selector",
+      "Cart Item",
+      "Shopping Cart",
+      "Cart Summary",
+      "Checkout Steps",
+      "Payment Method Selector",
+      "Order Summary",
+      "Order Status",
+      "Inventory Table",
+      "Sales KPI",
+      "Receipt View"
+    ],
+    "pessoas": [
+      "Person Card",
+      "Member Profile",
+      "User Profile Header",
+      "Contact Card",
+      "Team Card",
+      "Team Member List",
+      "Organization Chart",
+      "Hierarchy Tree",
+      "Relationship View",
+      "Attendance Indicator",
+      "Volunteer Schedule",
+      "Availability Selector",
+      "Participant List",
+      "Profile Timeline",
+      "Profile Tabs",
+      "Contact Information Panel"
+    ],
+    "autenticacao": [
+      "Login Form",
+      "Registration Form",
+      "Password Recovery",
+      "Two-Factor Verification",
+      "Session Expired",
+      "Unauthorized State",
+      "Permission Matrix",
+      "Role Selector",
+      "Access Summary",
+      "Account Switcher",
+      "Profile Settings",
+      "Security Settings"
+    ],
+    "midia": [
+      "Image Gallery",
+      "Lightbox",
+      "Video Player Wrapper",
+      "Video Card",
+      "Media Grid",
+      "Media Upload",
+      "File Preview",
+      "Document Viewer",
+      "PDF Preview",
+      "Media Metadata",
+      "Thumbnail Card",
+      "Content Carousel",
+      "Audio Player",
+      "Embedded Content"
+    ],
+    "landing": [
+      "Hero Section",
+      "Split Hero",
+      "Editorial Hero",
+      "CTA Section",
+      "Feature Grid",
+      "Feature Showcase",
+      "Testimonials",
+      "FAQ Section",
+      "Statistics Section",
+      "Pricing Section",
+      "Contact Section",
+      "Newsletter Form",
+      "Image and Text Section",
+      "Logo Cloud",
+      "Masonry Gallery",
+      "Gallery Section",
+      "Video Hero",
+      "Sticky Section",
+      "Editorial Footer",
+      "Multi-Column Footer",
+      "Mobile CTA",
+      "Announcement Banner"
+    ],
+    "patterns": [
+      "Lista de registros com filtros",
+      "Cadastro com múltiplas etapas",
+      "Edição de perfil",
+      "Gestão de usuários",
+      "Matriz de permissões",
+      "Página de configurações",
+      "Dashboard executivo",
+      "Gestão de tarefas",
+      "Lista e detalhes de pedidos",
+      "Gestão de equipes",
+      "Calendário de reservas",
+      "Agenda de eventos",
+      "Busca e seleção de pessoas",
+      "Upload e gestão de arquivos",
+      "Histórico de atividades",
+      "Central de notificações",
+      "Página de detalhes de entidade",
+      "Configurações organizacionais",
+      "Dashboard mobile",
+      "Onboarding",
+      "Autenticação",
+      "Landing page institucional"
+    ],
+    "templates": [
+      "Dashboard administrativo",
+      "SaaS com sidebar",
+      "Sistema de gestão",
+      "Portal institucional",
+      "Loja virtual",
+      "Aplicação de voluntariado",
+      "Gestão de eventos",
+      "Gestão de tarefas (template)",
+      "Aplicação mobile-first",
+      "Landing page",
+      "Página de autenticação",
+      "Portal de conteúdo"
+    ]
+  }
+}

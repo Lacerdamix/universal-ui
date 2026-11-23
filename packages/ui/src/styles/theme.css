@@ -1,0 +1,59 @@
+/* Ponte entre os tokens --uui-* e o Tailwind v4.
+   Tudo leva o prefixo "uui" para não colidir com o tema do app (um app shadcn continua com o seu bg-primary).
+   inline: as classes leem var(--uui-*) direto, então trocar data-theme, data-mode ou data-density muda tudo sem rebuild. */
+@theme inline {
+  --color-uui-background: var(--uui-background);
+  --color-uui-foreground: var(--uui-foreground);
+  --color-uui-surface: var(--uui-surface);
+  --color-uui-surface-elevated: var(--uui-surface-elevated);
+  --color-uui-primary: var(--uui-primary);
+  --color-uui-primary-foreground: var(--uui-primary-foreground);
+  --color-uui-secondary: var(--uui-secondary);
+  --color-uui-secondary-foreground: var(--uui-secondary-foreground);
+  --color-uui-muted: var(--uui-muted);
+  --color-uui-muted-foreground: var(--uui-muted-foreground);
+  --color-uui-accent: var(--uui-accent);
+  --color-uui-accent-foreground: var(--uui-accent-foreground);
+  --color-uui-border: var(--uui-border);
+  --color-uui-input: var(--uui-border-strong);
+  --color-uui-ring: var(--uui-focus-ring);
+  --color-uui-link: var(--uui-link);
+  --color-uui-overlay: var(--uui-overlay);
+  --color-uui-success: var(--uui-success);
+  --color-uui-success-foreground: var(--uui-success-foreground);
+  --color-uui-success-subtle: var(--uui-success-subtle);
+  --color-uui-warning: var(--uui-warning);
+  --color-uui-warning-foreground: var(--uui-warning-foreground);
+  --color-uui-warning-subtle: var(--uui-warning-subtle);
+  --color-uui-error: var(--uui-error);
+  --color-uui-error-foreground: var(--uui-error-foreground);
+  --color-uui-error-subtle: var(--uui-error-subtle);
+  --color-uui-info: var(--uui-info);
+  --color-uui-info-foreground: var(--uui-info-foreground);
+  --color-uui-info-subtle: var(--uui-info-subtle);
+
+  --font-uui: var(--uui-font-sans);
+  --font-uui-display: var(--uui-font-heading);
+  --font-uui-mono: var(--uui-font-mono);
+  --font-weight-uui-heading: var(--uui-weight-heading);
+
+  --radius-uui-sm: var(--uui-radius-sm);
+  --radius-uui-md: var(--uui-radius-md);
+  --radius-uui-lg: var(--uui-radius-lg);
+  --radius-uui-xl: var(--uui-radius-xl);
+
+  --shadow-uui-sm: var(--uui-shadow-sm);
+  --shadow-uui-md: var(--uui-shadow-md);
+  --shadow-uui-lg: var(--uui-shadow-lg);
+
+  --ease-uui: var(--uui-ease);
+
+  /* Densidade: viram h-uui-control, px-uui-control-x, py-uui-cell-y, gap-uui-gap... */
+  --spacing-uui-control: var(--uui-control-height);
+  --spacing-uui-control-sm: var(--uui-control-height-sm);
+  --spacing-uui-control-lg: var(--uui-control-height-lg);
+  --spacing-uui-control-x: var(--uui-control-padding);
+  --spacing-uui-cell-x: var(--uui-cell-padding-x);
+  --spacing-uui-cell-y: var(--uui-cell-padding-y);
+  --spacing-uui-gap: var(--uui-gap);
+}

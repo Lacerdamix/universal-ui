@@ -1,0 +1,13 @@
+{
+  "name": "file-upload",
+  "title": "FileUpload",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Seleção de arquivos por clique, teclado ou arrastar e soltar, com lista dos escolhidos e botão de remover. Respeita accept e multiple e avisa o que recusou. Não envia nada: devolve os File; com React Hook Form use Controller.",
+  "exports": ["FileUpload"],
+  "props": ["value / onValueChange (File[])", "onReject", "accept", "multiple", "prompt", "hint", "invalid", "disabled", "listLabel", "removeLabel"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["File Upload", "Dropzone"],
+  "related": ["field"]
+}

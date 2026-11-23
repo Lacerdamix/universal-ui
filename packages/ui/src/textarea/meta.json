@@ -1,0 +1,13 @@
+{
+  "name": "textarea",
+  "title": "Textarea",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Campo de texto longo nativo com os mesmos estados do Input e altura automática opcional (`autoResize`). Liga-se sozinho ao Field em volta.",
+  "exports": ["Textarea"],
+  "props": ["autoResize", "invalid", "rows", "todos os atributos de <textarea>"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Textarea"],
+  "related": ["field", "input"]
+}

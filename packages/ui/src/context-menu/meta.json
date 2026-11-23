@@ -1,0 +1,32 @@
+{
+  "name": "context-menu",
+  "title": "Context Menu",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Menu de contexto aberto por clique direito, toque longo ou teclado (tecla de menu, Shift+F10), na posição do ponteiro. Os itens são os mesmos do Menu.",
+  "exports": [
+    "ContextMenu",
+    "ContextMenuTrigger",
+    "ContextMenuContent",
+    "ContextMenuItem",
+    "ContextMenuLinkItem",
+    "ContextMenuCheckboxItem",
+    "ContextMenuRadioGroup",
+    "ContextMenuRadioItem",
+    "ContextMenuGroup",
+    "ContextMenuLabel",
+    "ContextMenuSeparator",
+    "ContextMenuShortcut"
+  ],
+  "props": [
+    "ContextMenu: open, defaultOpen, onOpenChange, disabled",
+    "ContextMenuTrigger: render, tabIndex",
+    "ContextMenuItem: variant default|danger, inset, disabled, closeOnClick, onClick",
+    "ContextMenuCheckboxItem: checked, defaultChecked, onCheckedChange",
+    "ContextMenuRadioGroup: value, defaultValue, onValueChange"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["menu"],
+  "covers": ["Context Menu"],
+  "related": ["menu"]
+}

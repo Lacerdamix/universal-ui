@@ -1,0 +1,4 @@
+:where(:root) {
+  /* Altura da barra sem a área segura: use para reservar espaço no fim do conteúdo. */
+  --uui-bottom-navigation-height: 3.5rem;
+}

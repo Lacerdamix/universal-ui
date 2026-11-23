@@ -1,0 +1,37 @@
+{
+  "name": "menu",
+  "title": "Menu",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Menu suspenso com itens, links, separador, rótulo de grupo, itens de checkbox e radio, item destrutivo e atalho à direita. Navegação por setas e letras.",
+  "exports": [
+    "Menu",
+    "MenuTrigger",
+    "MenuContent",
+    "MenuItem",
+    "MenuLinkItem",
+    "MenuCheckboxItem",
+    "MenuRadioGroup",
+    "MenuRadioItem",
+    "MenuGroup",
+    "MenuLabel",
+    "MenuSeparator",
+    "MenuShortcut",
+    "menuPopupClass"
+  ],
+  "props": [
+    "Menu: open, defaultOpen, onOpenChange, modal",
+    "MenuTrigger: render, disabled",
+    "MenuContent: side top|bottom|left|right, align start|center|end, sideOffset",
+    "MenuItem: variant default|danger, inset, disabled, closeOnClick, onClick",
+    "MenuLinkItem: href, render, inset",
+    "MenuCheckboxItem: checked, defaultChecked, onCheckedChange",
+    "MenuRadioGroup: value, defaultValue, onValueChange",
+    "MenuRadioItem: value",
+    "MenuLabel: inset"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Dropdown Menu"],
+  "related": ["context-menu", "popover", "button"]
+}

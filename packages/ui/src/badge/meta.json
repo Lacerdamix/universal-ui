@@ -1,0 +1,12 @@
+{
+  "name": "badge",
+  "title": "Badge",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Selo curto para contagem, categoria ou situação, com seis tons e ponto opcional. Não é interativo.",
+  "exports": ["Badge"],
+  "props": ["variant: neutral|primary|success|warning|error|info", "dot"],
+  "dependencies": ["class-variance-authority"],
+  "covers": ["Badge"],
+  "related": ["tag", "status-indicator"]
+}

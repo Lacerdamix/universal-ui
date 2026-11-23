@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+  - apps/*
+
+# Scripts de instalação de terceiros ficam bloqueados por padrão.
+# esbuild e @parcel/watcher trazem binário pronto; funcionam sem o postinstall.
+allowBuilds:
+  esbuild: false
+  "@parcel/watcher": false

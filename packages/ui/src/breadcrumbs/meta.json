@@ -1,0 +1,12 @@
+{
+  "name": "breadcrumbs",
+  "title": "Breadcrumbs",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Trilha de navegação em `nav`/`ol` com a página atual marcada. Em contêiner estreito os itens do meio viram um botão \"…\" que revela o caminho inteiro.",
+  "exports": ["Breadcrumbs", "BreadcrumbItem"],
+  "props": ["Breadcrumbs: label, expandLabel, separator", "BreadcrumbItem: href, current, render"],
+  "dependencies": ["@base-ui/react"],
+  "covers": ["Breadcrumbs"],
+  "related": ["page-header"]
+}

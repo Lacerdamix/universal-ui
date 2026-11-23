@@ -1,0 +1,16 @@
+{
+  "name": "radio-group",
+  "title": "RadioGroup",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Grupo de opções exclusivas com radios nativos: fieldset com legend, ajuda e erro, orientação vertical ou horizontal. Funciona com `register` do React Hook Form em cada Radio ou controlado por `value`.",
+  "exports": ["RadioGroup", "Radio"],
+  "props": [
+    "RadioGroup: legend, hideLegend, description, error, orientation vertical|horizontal, name, value, defaultValue, onValueChange, required, disabled",
+    "Radio: value, children (rótulo), description, todos os atributos de <input type=radio>"
+  ],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Radio Group"],
+  "related": ["field", "checkbox", "select"]
+}

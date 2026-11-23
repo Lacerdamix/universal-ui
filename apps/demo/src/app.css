@@ -1,0 +1,9 @@
+/* Um app com Tailwind v4 consome a biblioteca assim: o Tailwind do app gera as classes dos componentes. */
+@import "tailwindcss";
+@import "@lacerdamix/ui/theme.css";
+@import "@lacerdamix/ui/themes/bn.css";
+@import "@lacerdamix/ui/themes/exemplo.css";
+
+body {
+  @apply bg-uui-background font-uui text-uui-foreground;
+}

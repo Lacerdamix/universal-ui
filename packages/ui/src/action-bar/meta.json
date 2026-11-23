@@ -1,0 +1,12 @@
+{
+  "name": "action-bar",
+  "title": "ActionBar",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Barra de ações presa na base ou no topo de uma área que rola (salvar e cancelar de um formulário longo, ações em lote), com texto de contexto. No celular as ações ocupam a largura toda e respeitam a área segura.",
+  "exports": ["ActionBar"],
+  "props": ["position: bottom|top", "sticky", "info", "label"],
+  "dependencies": [],
+  "covers": ["Action Bar", "Sticky Toolbar"],
+  "related": ["page-header", "button"]
+}

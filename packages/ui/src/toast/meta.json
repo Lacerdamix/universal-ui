@@ -1,0 +1,18 @@
+{
+  "name": "toast",
+  "title": "Toast",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Notificações disparadas por função (`toast`, `toast.success`, `toast.error`, com ação, com promise), em pilha recolhida que abre no hover ou foco, com dispensa por X, arrasto ou tempo, numa região aria-live.",
+  "exports": ["ToastProvider", "toast"],
+  "props": [
+    "ToastProvider: position top|bottom-left|center|right, limit, duration, label, closeLabel",
+    "toast(title, { description, action: { label, onClick }, duration, id, onClose })",
+    "toast.success | error | warning | info | promise | dismiss"
+  ],
+  "css": true,
+  "dependencies": ["@base-ui/react"],
+  "uses": ["button"],
+  "covers": ["Toast", "Sonner-style Notifications"],
+  "related": ["alert-dialog", "button"]
+}

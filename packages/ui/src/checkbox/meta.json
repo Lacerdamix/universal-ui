@@ -1,0 +1,13 @@
+{
+  "name": "checkbox",
+  "title": "Checkbox",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Checkbox nativo estilizado com rótulo (children), descrição e estado misto (`indeterminate`). Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+  "exports": ["Checkbox"],
+  "props": ["children (rótulo)", "description", "indeterminate", "invalid", "todos os atributos de <input type=checkbox>"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Checkbox"],
+  "related": ["field", "switch", "radio-group"]
+}

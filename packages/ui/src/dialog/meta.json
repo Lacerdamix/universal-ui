@@ -1,0 +1,13 @@
+{
+  "name": "dialog",
+  "title": "Dialog",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Modal com foco preso, Esc para fechar, devolução do foco, corpo rolável e rodapé de ações que empilha no celular.",
+  "exports": ["Dialog", "DialogTrigger", "DialogContent", "DialogTitle", "DialogDescription", "DialogBody", "DialogFooter", "DialogClose"],
+  "props": ["Dialog: open, defaultOpen, onOpenChange", "DialogContent: size sm|md|lg, closeLabel", "DialogTrigger/DialogClose: render"],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Dialog"],
+  "related": ["button"]
+}

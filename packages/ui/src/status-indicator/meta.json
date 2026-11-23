@@ -1,0 +1,12 @@
+{
+  "name": "status-indicator",
+  "title": "Status Indicator",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Ponto e texto para a situação de um registro (ativo, pendente, inativo, erro). Cada estado tem forma própria além da cor, e o texto está sempre visível.",
+  "exports": ["StatusIndicator"],
+  "props": ["status: active|pending|inactive|error", "children (texto do estado)"],
+  "dependencies": [],
+  "covers": ["Status Indicator"],
+  "related": ["badge"]
+}

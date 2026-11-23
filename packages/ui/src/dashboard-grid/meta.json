@@ -1,0 +1,12 @@
+{
+  "name": "dashboard-grid",
+  "title": "DashboardGrid",
+  "category": "dashboards",
+  "status": "estavel",
+  "description": "Grade responsiva de cartões: 1 coluna no celular, 2 no tamanho médio e `columns` quando há espaço, pela largura do contêiner. Cada item define quantas colunas e linhas ocupa.",
+  "exports": ["DashboardGrid", "DashboardGridItem"],
+  "props": ["DashboardGrid: columns", "DashboardGridItem: colSpan (número ou full), rowSpan"],
+  "dependencies": [],
+  "covers": ["Dashboard Grid"],
+  "related": ["stat-card", "sparkline"]
+}

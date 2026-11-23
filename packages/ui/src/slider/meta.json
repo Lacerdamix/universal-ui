@@ -1,0 +1,28 @@
+{
+  "name": "slider",
+  "title": "Slider",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Controle deslizante de valor único ou de intervalo com dois polegares (passe [início, fim]). Teclado, mínimo, máximo, passo, valor formatado e envio nativo pelo name. Com React Hook Form use Controller.",
+  "exports": ["Slider"],
+  "props": [
+    "value / defaultValue (number ou [início, fim])",
+    "onValueChange",
+    "onValueCommitted",
+    "min",
+    "max",
+    "step",
+    "minStepsBetweenValues",
+    "name",
+    "disabled",
+    "invalid",
+    "showValue",
+    "format (Intl.NumberFormatOptions)",
+    "locale",
+    "thumbLabels"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["field"],
+  "covers": ["Slider", "Range Slider"],
+  "related": ["number-input", "field"]
+}

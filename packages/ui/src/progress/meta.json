@@ -1,0 +1,13 @@
+{
+  "name": "progress",
+  "title": "Progress",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Barra de progresso sobre o <progress> nativo, determinada ou indeterminada, com rótulo e valor em texto. CircularProgress é a versão em anel (SVG).",
+  "exports": ["Progress", "CircularProgress"],
+  "props": ["value (sem valor = indeterminado)", "max", "showValue", "formatValue", "Progress: label", "CircularProgress: size sm|md|lg"],
+  "css": true,
+  "dependencies": [],
+  "covers": ["Progress", "Circular Progress"],
+  "related": ["spinner", "skeleton"]
+}

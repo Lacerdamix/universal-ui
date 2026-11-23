@@ -1,0 +1,12 @@
+{
+  "name": "timeline",
+  "title": "Timeline",
+  "category": "workflows",
+  "status": "estavel",
+  "description": "Linha do tempo vertical de eventos em lista ordenada: marcador com ícone, avatar ou ponto, título, horário e descrição. Serve de histórico de um registro e de feed de atividades.",
+  "exports": ["Timeline", "TimelineItem"],
+  "props": ["TimelineItem: title, time, dateTime, icon, tone neutral|success|warning|error|info"],
+  "dependencies": [],
+  "covers": ["Timeline", "Activity Feed"],
+  "related": ["stepper"]
+}

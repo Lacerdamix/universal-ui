@@ -1,0 +1,12 @@
+{
+  "name": "table",
+  "title": "Table",
+  "category": "tabelas",
+  "status": "estavel",
+  "description": "Tabela HTML semântica com rolagem horizontal própria, cabeçalho fixo opcional, zebra e alinhamento numérico. Base da DataTable.",
+  "exports": ["Table", "TableHeader", "TableBody", "TableRow", "TableHead", "TableCell"],
+  "props": ["Table: label, striped, stickyHeader, wrapperProps", "TableHead/TableCell: align start|end"],
+  "dependencies": [],
+  "covers": ["Basic Table"],
+  "related": ["data-table"]
+}

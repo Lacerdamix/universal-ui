@@ -1,0 +1,1427 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "universal-ui",
+  "homepage": "https://example.invalid/universal-ui",
+  "items": [
+    {
+      "name": "tokens",
+      "type": "registry:file",
+      "title": "Tokens e temas",
+      "description": "Tokens --uui-*, ponte para o Tailwind v4, temas e utilitários (cn). Todo componente depende deste item.",
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/styles/tokens.css",
+          "type": "registry:file",
+          "target": "components/uui/styles/tokens.css"
+        },
+        {
+          "path": "packages/ui/src/styles/theme.css",
+          "type": "registry:file",
+          "target": "components/uui/styles/theme.css"
+        },
+        {
+          "path": "packages/ui/src/themes/bn.css",
+          "type": "registry:file",
+          "target": "components/uui/themes/bn.css"
+        },
+        {
+          "path": "packages/ui/src/themes/exemplo.css",
+          "type": "registry:file",
+          "target": "components/uui/themes/exemplo.css"
+        },
+        {
+          "path": "packages/ui/src/utils/cn.ts",
+          "type": "registry:file",
+          "target": "components/uui/utils/cn.ts"
+        },
+        {
+          "path": "packages/ui/src/utils/cx.ts",
+          "type": "registry:file",
+          "target": "components/uui/utils/cx.ts"
+        },
+        {
+          "path": "packages/ui/src/utils/use-controlled.ts",
+          "type": "registry:file",
+          "target": "components/uui/utils/use-controlled.ts"
+        }
+      ],
+      "docs": "Requer Tailwind v4. No CSS global do app: @import \"tailwindcss\"; e depois @import dos arquivos components/uui/styles/tokens.css, components/uui/styles/theme.css e do tema (components/uui/themes/<tema>.css)."
+    },
+    {
+      "name": "accordion",
+      "type": "registry:component",
+      "title": "Accordion",
+      "description": "Seções que abrem e fecham, uma por vez ou várias (`multiple`), com animação de altura e título no nível certo da página.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/accordion/accordion.tsx",
+          "type": "registry:component",
+          "target": "components/uui/accordion/accordion.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "action-bar",
+      "type": "registry:component",
+      "title": "ActionBar",
+      "description": "Barra de ações presa na base ou no topo de uma área que rola (salvar e cancelar de um formulário longo, ações em lote), com texto de contexto. No celular as ações ocupam a largura toda e respeitam a área segura.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/action-bar/action-bar.tsx",
+          "type": "registry:component",
+          "target": "components/uui/action-bar/action-bar.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "alert",
+      "type": "registry:component",
+      "title": "Alert",
+      "description": "Aviso em linha com quatro variantes, cada uma com ícone próprio além da cor. Tem título, descrição, espaço para ação e botão de dispensar.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/alert/alert.tsx",
+          "type": "registry:component",
+          "target": "components/uui/alert/alert.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:component",
+      "title": "Alert Dialog",
+      "description": "Confirmação que exige resposta: não fecha clicando fora, tem título, descrição, ação e cancelar. Reaproveita a janela e as classes do Dialog.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/dialog",
+        "@uui/button"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/alert-dialog/alert-dialog.tsx",
+          "type": "registry:component",
+          "target": "components/uui/alert-dialog/alert-dialog.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "app-shell",
+      "type": "registry:component",
+      "title": "AppShell",
+      "description": "Estrutura de aplicação: link \"Pular para o conteúdo\", menu lateral com grupos e itens, barra do topo e `main`. O menu lateral recolhe para só ícones no desktop e vira painel deslizante com foco preso no celular. Itens aceitam o Link do roteador por `render`.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/button"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/app-shell/app-shell.tsx",
+          "type": "registry:component",
+          "target": "components/uui/app-shell/app-shell.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "avatar",
+      "type": "registry:component",
+      "title": "Avatar",
+      "description": "Foto de perfil com iniciais de reserva quando a imagem falta ou falha, em três tamanhos. AvatarGroup sobrepõe avatares com limite e \"+N\".",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/avatar/avatar.tsx",
+          "type": "registry:component",
+          "target": "components/uui/avatar/avatar.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "badge",
+      "type": "registry:component",
+      "title": "Badge",
+      "description": "Selo curto para contagem, categoria ou situação, com seis tons e ponto opcional. Não é interativo.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/badge/badge.tsx",
+          "type": "registry:component",
+          "target": "components/uui/badge/badge.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "bottom-navigation",
+      "type": "registry:component",
+      "title": "BottomNavigation",
+      "description": "Barra inferior de navegação para aplicação no celular, com 3 a 5 destinos (ícone, rótulo e selo opcional), destino atual marcado e respeito à área segura do aparelho.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/bottom-navigation/bottom-navigation.tsx",
+          "type": "registry:component",
+          "target": "components/uui/bottom-navigation/bottom-navigation.tsx"
+        },
+        {
+          "path": "packages/ui/src/bottom-navigation/bottom-navigation.css",
+          "type": "registry:file",
+          "target": "components/uui/bottom-navigation/bottom-navigation.css"
+        }
+      ],
+      "docs": "Importe também components/uui/bottom-navigation/bottom-navigation.css no CSS global.",
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "breadcrumbs",
+      "type": "registry:component",
+      "title": "Breadcrumbs",
+      "description": "Trilha de navegação em `nav`/`ol` com a página atual marcada. Em contêiner estreito os itens do meio viram um botão \"…\" que revela o caminho inteiro.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/breadcrumbs/breadcrumbs.tsx",
+          "type": "registry:component",
+          "target": "components/uui/breadcrumbs/breadcrumbs.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "button",
+      "type": "registry:component",
+      "title": "Button",
+      "description": "Botão de ação com variantes, tamanhos, estado de carregamento e versão só com ícone. Vira link com `render`.",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/button/button.tsx",
+          "type": "registry:component",
+          "target": "components/uui/button/button.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "button-group",
+      "type": "registry:component",
+      "title": "Button Group",
+      "description": "ButtonGroup une botões relacionados num role=\"group\" nomeado, horizontal ou vertical. ToggleButton é o Button de liga e desliga (aria-pressed), controlado ou não.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/button"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/button-group/button-group.tsx",
+          "type": "registry:component",
+          "target": "components/uui/button-group/button-group.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "card",
+      "type": "registry:component",
+      "title": "Card",
+      "description": "Superfície que agrupa um assunto, montada com cabeçalho, título, descrição, corpo e rodapé de ações. O nível do título muda com `render`.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/card/card.tsx",
+          "type": "registry:component",
+          "target": "components/uui/card/card.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:component",
+      "title": "Checkbox",
+      "description": "Checkbox nativo estilizado com rótulo (children), descrição e estado misto (`indeterminate`). Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/checkbox/checkbox.tsx",
+          "type": "registry:component",
+          "target": "components/uui/checkbox/checkbox.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "combobox",
+      "type": "registry:component",
+      "title": "Combobox",
+      "description": "Seleção com busca: digitar filtra a lista (sem diferenciar acento), setas e Enter escolhem, com estado vazio e botão de limpar. Com `multiple`, as escolhas viram chips removíveis. Guarda o value das opções; com React Hook Form use Controller.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/combobox/combobox.tsx",
+          "type": "registry:component",
+          "target": "components/uui/combobox/combobox.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:component",
+      "title": "Context Menu",
+      "description": "Menu de contexto aberto por clique direito, toque longo ou teclado (tecla de menu, Shift+F10), na posição do ponteiro. Os itens são os mesmos do Menu.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/menu"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/context-menu/context-menu.tsx",
+          "type": "registry:component",
+          "target": "components/uui/context-menu/context-menu.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "dashboard-grid",
+      "type": "registry:component",
+      "title": "DashboardGrid",
+      "description": "Grade responsiva de cartões: 1 coluna no celular, 2 no tamanho médio e `columns` quando há espaço, pela largura do contêiner. Cada item define quantas colunas e linhas ocupa.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "dashboards"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/dashboard-grid/dashboard-grid.tsx",
+          "type": "registry:component",
+          "target": "components/uui/dashboard-grid/dashboard-grid.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "data-table",
+      "type": "registry:component",
+      "title": "DataTable",
+      "description": "Tabela de dados com busca, ordenação, paginação, seleção, ações em lote e estados de carregando, vazio e erro. Funciona no cliente ou no modo servidor (`manual`), sem conhecer API nem permissão.",
+      "dependencies": [
+        "@tanstack/react-table"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/table",
+        "@uui/pagination",
+        "@uui/input"
+      ],
+      "categories": [
+        "tabelas"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/data-table/data-table.tsx",
+          "type": "registry:component",
+          "target": "components/uui/data-table/data-table.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "dialog",
+      "type": "registry:component",
+      "title": "Dialog",
+      "description": "Modal com foco preso, Esc para fechar, devolução do foco, corpo rolável e rodapé de ações que empilha no celular.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/dialog/dialog.tsx",
+          "type": "registry:component",
+          "target": "components/uui/dialog/dialog.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "drawer",
+      "type": "registry:component",
+      "title": "Drawer",
+      "description": "Painel que sai da direita, da esquerda ou de baixo (folha inferior no celular), com título, corpo rolável e rodapé. Foco preso, Esc, clique fora e arrasto para fechar.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/drawer/drawer.tsx",
+          "type": "registry:component",
+          "target": "components/uui/drawer/drawer.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "empty-state",
+      "type": "registry:component",
+      "title": "Empty State",
+      "description": "Estados de tela inteira ou de lista: EmptyState (ícone, título, descrição, ação), ErrorState (role=\"alert\" com tentar de novo) e LoadingState (spinner e texto em role=\"status\").",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/button",
+        "@uui/spinner"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/empty-state/empty-state.tsx",
+          "type": "registry:component",
+          "target": "components/uui/empty-state/empty-state.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "field",
+      "type": "registry:component",
+      "title": "Field",
+      "description": "Liga label, texto de ajuda e mensagem de erro a um controle (id, aria-describedby, aria-invalid). Recebe o erro do React Hook Form; não valida nada.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/field/field.tsx",
+          "type": "registry:component",
+          "target": "components/uui/field/field.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "field-group",
+      "type": "registry:component",
+      "title": "FieldGroup",
+      "description": "Agrupa campos relacionados em um fieldset com legend, descrição e grade responsiva de até 4 colunas, que responde à largura do próprio grupo (container query). `disabled` desabilita os campos de dentro.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/field-group/field-group.tsx",
+          "type": "registry:component",
+          "target": "components/uui/field-group/field-group.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "file-upload",
+      "type": "registry:component",
+      "title": "FileUpload",
+      "description": "Seleção de arquivos por clique, teclado ou arrastar e soltar, com lista dos escolhidos e botão de remover. Respeita accept e multiple e avisa o que recusou. Não envia nada: devolve os File; com React Hook Form use Controller.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/file-upload/file-upload.tsx",
+          "type": "registry:component",
+          "target": "components/uui/file-upload/file-upload.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:component",
+      "title": "Hover Card",
+      "description": "Cartão de prévia de um link, que aparece ao passar o mouse ou focar pelo teclado. Complemento visual: não entra na leitura de tela nem abre por toque.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/hover-card/hover-card.tsx",
+          "type": "registry:component",
+          "target": "components/uui/hover-card/hover-card.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "input",
+      "type": "registry:component",
+      "title": "Input",
+      "description": "Campo de texto nativo com tamanhos e estados (hover, foco, inválido, somente leitura, desabilitado). Liga-se sozinho ao Field em volta.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/input/input.tsx",
+          "type": "registry:component",
+          "target": "components/uui/input/input.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "link",
+      "type": "registry:component",
+      "title": "Link",
+      "description": "Link de texto sempre sublinhado. Com `external` abre em nova aba, mostra ícone e avisa o leitor de tela. Vira o link do roteador com `render`.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/link/link.tsx",
+          "type": "registry:component",
+          "target": "components/uui/link/link.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "menu",
+      "type": "registry:component",
+      "title": "Menu",
+      "description": "Menu suspenso com itens, links, separador, rótulo de grupo, itens de checkbox e radio, item destrutivo e atalho à direita. Navegação por setas e letras.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/menu/menu.tsx",
+          "type": "registry:component",
+          "target": "components/uui/menu/menu.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "navbar",
+      "type": "registry:component",
+      "title": "Navbar",
+      "description": "Barra de site institucional com logo, links e ação. No celular os links e a ação ficam atrás de um botão de menu; Esc fecha e devolve o foco. Links aceitam o Link do roteador por `render`.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/button"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/navbar/navbar.tsx",
+          "type": "registry:component",
+          "target": "components/uui/navbar/navbar.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "number-input",
+      "type": "registry:component",
+      "title": "NumberInput",
+      "description": "Campo numérico com botões de mais e menos, setas do teclado, mínimo, máximo, passo e formatação por idioma. Devolve number (ou null); com React Hook Form use Controller.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/input",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/number-input/number-input.tsx",
+          "type": "registry:component",
+          "target": "components/uui/number-input/number-input.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "otp-input",
+      "type": "registry:component",
+      "title": "OtpInput",
+      "description": "Código de verificação em casas separadas: avança ao digitar, aceita colar o código inteiro, navega por setas e pede o preenchimento automático do SMS (autocomplete one-time-code). Não confere o código; com React Hook Form use Controller.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/otp-input/otp-input.tsx",
+          "type": "registry:component",
+          "target": "components/uui/otp-input/otp-input.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "page-header",
+      "type": "registry:component",
+      "title": "PageHeader",
+      "description": "Cabeçalho de página (trilha, título, descrição, ações) e cabeçalho de seção. As ações descem para a linha de baixo quando o espaço é estreito.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/page-header/page-header.tsx",
+          "type": "registry:component",
+          "target": "components/uui/page-header/page-header.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "pagination",
+      "type": "registry:component",
+      "title": "Pagination",
+      "description": "Navegação entre páginas com anterior, próxima, números e reticências. No celular mostra só anterior, atual e próxima.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/pagination/pagination.tsx",
+          "type": "registry:component",
+          "target": "components/uui/pagination/pagination.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "password-input",
+      "type": "registry:component",
+      "title": "PasswordInput",
+      "description": "Campo de senha com botão de mostrar e ocultar (aria-pressed e nome que muda). Não mede força nem valida; liga-se ao Field em volta.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/input",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/password-input/password-input.tsx",
+          "type": "registry:component",
+          "target": "components/uui/password-input/password-input.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "popover",
+      "type": "registry:component",
+      "title": "Popover",
+      "description": "Painel flutuante ancorado a um gatilho, com conteúdo interativo, título e seta opcionais. Fecha com Esc ou clique fora e devolve o foco.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/popover/popover.tsx",
+          "type": "registry:component",
+          "target": "components/uui/popover/popover.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "progress",
+      "type": "registry:component",
+      "title": "Progress",
+      "description": "Barra de progresso sobre o <progress> nativo, determinada ou indeterminada, com rótulo e valor em texto. CircularProgress é a versão em anel (SVG).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/progress/progress.tsx",
+          "type": "registry:component",
+          "target": "components/uui/progress/progress.tsx"
+        },
+        {
+          "path": "packages/ui/src/progress/progress.css",
+          "type": "registry:file",
+          "target": "components/uui/progress/progress.css"
+        }
+      ],
+      "docs": "Importe também components/uui/progress/progress.css no CSS global.",
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:component",
+      "title": "RadioGroup",
+      "description": "Grupo de opções exclusivas com radios nativos: fieldset com legend, ajuda e erro, orientação vertical ou horizontal. Funciona com `register` do React Hook Form em cada Radio ou controlado por `value`.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/radio-group/radio-group.tsx",
+          "type": "registry:component",
+          "target": "components/uui/radio-group/radio-group.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:component",
+      "title": "Scroll Area",
+      "description": "Área de rolagem com rolagem nativa (roda, toque, teclado) e barra estilizada, vertical, horizontal ou ambas, que aparece ao passar o mouse ou rolar.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/scroll-area/scroll-area.tsx",
+          "type": "registry:component",
+          "target": "components/uui/scroll-area/scroll-area.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "search-input",
+      "type": "registry:component",
+      "title": "SearchInput",
+      "description": "Campo de busca (<input type=\"search\">) com lupa e botão de limpar nomeado, que só aparece quando há texto. Devolve o texto pelo onChange; não filtra nem busca nada.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/input",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/search-input/search-input.tsx",
+          "type": "registry:component",
+          "target": "components/uui/search-input/search-input.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "select",
+      "type": "registry:component",
+      "title": "Select",
+      "description": "Select nativo estilizado com placeholder, seta e tamanhos. Usa <option> e <optgroup> comuns, abre o seletor do sistema no celular e funciona com `register` do React Hook Form.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/select/select.tsx",
+          "type": "registry:component",
+          "target": "components/uui/select/select.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "separator",
+      "type": "registry:component",
+      "title": "Separator",
+      "description": "Linha divisória horizontal ou vertical, com rótulo central opcional. Sem rótulo é um <hr> nativo.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/separator/separator.tsx",
+          "type": "registry:component",
+          "target": "components/uui/separator/separator.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:component",
+      "title": "Skeleton",
+      "description": "Marcador de conteúdo carregando em forma de linha, círculo ou bloco. O pulso usa os tokens de duração e para com prefers-reduced-motion.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/skeleton/skeleton.tsx",
+          "type": "registry:component",
+          "target": "components/uui/skeleton/skeleton.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "slider",
+      "type": "registry:component",
+      "title": "Slider",
+      "description": "Controle deslizante de valor único ou de intervalo com dois polegares (passe [início, fim]). Teclado, mínimo, máximo, passo, valor formatado e envio nativo pelo name. Com React Hook Form use Controller.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/slider/slider.tsx",
+          "type": "registry:component",
+          "target": "components/uui/slider/slider.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "sparkline",
+      "type": "registry:component",
+      "title": "Sparkline",
+      "description": "Mini gráfico de linha em SVG puro, sem biblioteca, com descrição acessível obrigatória e área preenchida opcional. Ocupa a largura do contêiner.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "dashboards"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/sparkline/sparkline.tsx",
+          "type": "registry:component",
+          "target": "components/uui/sparkline/sparkline.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "spinner",
+      "type": "registry:component",
+      "title": "Spinner",
+      "description": "Indicador de carregamento sem prazo conhecido: role=\"status\" com rótulo para leitor de tela, em três tamanhos.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/spinner/spinner.tsx",
+          "type": "registry:component",
+          "target": "components/uui/spinner/spinner.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "stat-card",
+      "type": "registry:component",
+      "title": "StatCard",
+      "description": "Cartão de indicador com rótulo, valor, variação (seta, sinal e cor), texto de comparação, slot para gráfico pequeno e estado de carregando. O `TrendIndicator` também funciona sozinho.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "dashboards"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/stat-card/stat-card.tsx",
+          "type": "registry:component",
+          "target": "components/uui/stat-card/stat-card.tsx"
+        },
+        {
+          "path": "packages/ui/src/stat-card/stat-card.css",
+          "type": "registry:file",
+          "target": "components/uui/stat-card/stat-card.css"
+        }
+      ],
+      "docs": "Importe também components/uui/stat-card/stat-card.css no CSS global.",
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "status-indicator",
+      "type": "registry:component",
+      "title": "Status Indicator",
+      "description": "Ponto e texto para a situação de um registro (ativo, pendente, inativo, erro). Cada estado tem forma própria além da cor, e o texto está sempre visível.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/status-indicator/status-indicator.tsx",
+          "type": "registry:component",
+          "target": "components/uui/status-indicator/status-indicator.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "stepper",
+      "type": "registry:component",
+      "title": "Stepper",
+      "description": "Etapas de um fluxo, na horizontal ou na vertical, com estado concluída, atual e pendente mostrado por ícone, número e texto para leitor de tela. Etapas concluídas podem virar botões para voltar.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/stepper/stepper.tsx",
+          "type": "registry:component",
+          "target": "components/uui/stepper/stepper.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "switch",
+      "type": "registry:component",
+      "title": "Switch",
+      "description": "Chave liga/desliga: checkbox nativo com role=\"switch\", rótulo (children) e descrição. Funciona com `register` do React Hook Form e liga-se ao Field em volta.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/switch/switch.tsx",
+          "type": "registry:component",
+          "target": "components/uui/switch/switch.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "table",
+      "type": "registry:component",
+      "title": "Table",
+      "description": "Tabela HTML semântica com rolagem horizontal própria, cabeçalho fixo opcional, zebra e alinhamento numérico. Base da DataTable.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "tabelas"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/table/table.tsx",
+          "type": "registry:component",
+          "target": "components/uui/table/table.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "tabs",
+      "type": "registry:component",
+      "title": "Tabs",
+      "description": "Abas com lista, gatilhos, painéis e indicador deslizante, na horizontal (rola de lado no celular) ou na vertical. Navegação por setas.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/tabs/tabs.tsx",
+          "type": "registry:component",
+          "target": "components/uui/tabs/tabs.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "tag",
+      "type": "registry:component",
+      "title": "Tag",
+      "description": "Tag é um rótulo estático; Chip é o rótulo interativo, removível (botão de remover nomeado) e/ou selecionável (aria-pressed).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/tag/tag.tsx",
+          "type": "registry:component",
+          "target": "components/uui/tag/tag.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "textarea",
+      "type": "registry:component",
+      "title": "Textarea",
+      "description": "Campo de texto longo nativo com os mesmos estados do Input e altura automática opcional (`autoResize`). Liga-se sozinho ao Field em volta.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/field"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/textarea/textarea.tsx",
+          "type": "registry:component",
+          "target": "components/uui/textarea/textarea.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "timeline",
+      "type": "registry:component",
+      "title": "Timeline",
+      "description": "Linha do tempo vertical de eventos em lista ordenada: marcador com ícone, avatar ou ponto, título, horário e descrição. Serve de histórico de um registro e de feed de atividades.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "workflows"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/timeline/timeline.tsx",
+          "type": "registry:component",
+          "target": "components/uui/timeline/timeline.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "toast",
+      "type": "registry:component",
+      "title": "Toast",
+      "description": "Notificações disparadas por função (`toast`, `toast.success`, `toast.error`, com ação, com promise), em pilha recolhida que abre no hover ou foco, com dispensa por X, arrasto ou tempo, numa região aria-live.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens",
+        "@uui/button"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/toast/toast.tsx",
+          "type": "registry:component",
+          "target": "components/uui/toast/toast.tsx"
+        },
+        {
+          "path": "packages/ui/src/toast/toast.css",
+          "type": "registry:file",
+          "target": "components/uui/toast/toast.css"
+        }
+      ],
+      "docs": "Importe também components/uui/toast/toast.css no CSS global.",
+      "meta": {
+        "status": "estavel"
+      }
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:component",
+      "title": "Tooltip",
+      "description": "Rótulo visual que aparece ao passar o mouse ou focar pelo teclado, com provider de atraso, posição e seta. Não abre por toque.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "fundamentais"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/tooltip/tooltip.tsx",
+          "type": "registry:component",
+          "target": "components/uui/tooltip/tooltip.tsx"
+        }
+      ],
+      "meta": {
+        "status": "estavel"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+/* O Tailwind não declara keyframes de componente: o pulso do esqueleto fica aqui. */
+@keyframes uui-stat-card-pulse {
+  to {
+    opacity: 0.4;
+  }
+}

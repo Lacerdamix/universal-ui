@@ -1,0 +1,12 @@
+{
+  "name": "alert",
+  "title": "Alert",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Aviso em linha com quatro variantes, cada uma com ícone próprio além da cor. Tem título, descrição, espaço para ação e botão de dispensar.",
+  "exports": ["Alert"],
+  "props": ["variant: info|success|warning|error", "title", "icon", "action", "dismissible", "onDismiss", "dismissLabel"],
+  "dependencies": [],
+  "covers": ["Alert"],
+  "related": ["button", "empty-state"]
+}

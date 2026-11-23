@@ -1,0 +1,12 @@
+{
+  "name": "sparkline",
+  "title": "Sparkline",
+  "category": "dashboards",
+  "status": "estavel",
+  "description": "Mini gráfico de linha em SVG puro, sem biblioteca, com descrição acessível obrigatória e área preenchida opcional. Ocupa a largura do contêiner.",
+  "exports": ["Sparkline", "sparklinePoints"],
+  "props": ["data: number[]", "label (descrição acessível, obrigatória)", "area"],
+  "dependencies": [],
+  "covers": ["Sparkline"],
+  "related": ["stat-card"]
+}

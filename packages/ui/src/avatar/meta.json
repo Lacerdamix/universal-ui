@@ -1,0 +1,12 @@
+{
+  "name": "avatar",
+  "title": "Avatar",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Foto de perfil com iniciais de reserva quando a imagem falta ou falha, em três tamanhos. AvatarGroup sobrepõe avatares com limite e \"+N\".",
+  "exports": ["Avatar", "AvatarGroup"],
+  "props": ["Avatar: name, src, fallback, size sm|md|lg", "AvatarGroup: max, size sm|md|lg, overflowLabel"],
+  "dependencies": ["class-variance-authority"],
+  "covers": ["Avatar", "Avatar Group"],
+  "related": ["badge"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "spinner",
+  "title": "Spinner",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Indicador de carregamento sem prazo conhecido: role=\"status\" com rótulo para leitor de tela, em três tamanhos.",
+  "exports": ["Spinner"],
+  "props": ["size: sm|md|lg", "label"],
+  "dependencies": [],
+  "covers": ["Spinner"],
+  "related": ["progress", "skeleton", "empty-state"]
+}

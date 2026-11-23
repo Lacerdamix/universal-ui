@@ -1,0 +1,12 @@
+{
+  "name": "skeleton",
+  "title": "Skeleton",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Marcador de conteúdo carregando em forma de linha, círculo ou bloco. O pulso usa os tokens de duração e para com prefers-reduced-motion.",
+  "exports": ["Skeleton"],
+  "props": ["shape: line|circle|block", "width", "height"],
+  "dependencies": ["class-variance-authority"],
+  "covers": ["Skeleton"],
+  "related": ["spinner", "empty-state"]
+}

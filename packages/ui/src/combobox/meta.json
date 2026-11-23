@@ -1,0 +1,29 @@
+{
+  "name": "combobox",
+  "title": "Combobox",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Seleção com busca: digitar filtra a lista (sem diferenciar acento), setas e Enter escolhem, com estado vazio e botão de limpar. Com `multiple`, as escolhas viram chips removíveis. Guarda o value das opções; com React Hook Form use Controller.",
+  "exports": ["Combobox"],
+  "props": [
+    "options: {value, label, disabled}[]",
+    "value / defaultValue / onValueChange (string | null; com multiple, string[])",
+    "multiple",
+    "placeholder",
+    "emptyText",
+    "size: sm|md|lg",
+    "invalid",
+    "name",
+    "disabled",
+    "readOnly",
+    "required",
+    "clearLabel",
+    "toggleLabel",
+    "selectedLabel",
+    "removeLabel"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["field"],
+  "covers": ["Combobox", "Multi Select"],
+  "related": ["select", "search-input", "field"]
+}

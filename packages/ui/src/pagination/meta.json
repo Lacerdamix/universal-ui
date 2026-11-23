@@ -1,0 +1,12 @@
+{
+  "name": "pagination",
+  "title": "Pagination",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Navegação entre páginas com anterior, próxima, números e reticências. No celular mostra só anterior, atual e próxima.",
+  "exports": ["Pagination", "pageRange"],
+  "props": ["page (começa em 1)", "pageCount", "onPageChange", "siblings", "labels"],
+  "dependencies": [],
+  "covers": ["Pagination"],
+  "related": ["data-table"]
+}

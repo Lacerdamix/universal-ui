@@ -1,0 +1,11 @@
+/* Faixa do Progress indeterminado (a classe animate-[uui-progress-slide_...] fica no progress.tsx).
+   Com a faixa em 40% do trilho, -67% a deixa toda fora à esquerda e 167% toda fora à direita. */
+@keyframes uui-progress-slide {
+  from {
+    background-position-x: -67%;
+  }
+
+  to {
+    background-position-x: 167%;
+  }
+}

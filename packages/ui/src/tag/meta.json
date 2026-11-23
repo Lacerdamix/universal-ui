@@ -1,0 +1,12 @@
+{
+  "name": "tag",
+  "title": "Tag",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Tag é um rótulo estático; Chip é o rótulo interativo, removível (botão de remover nomeado) e/ou selecionável (aria-pressed).",
+  "exports": ["Tag", "Chip"],
+  "props": ["Tag: size sm|md", "Chip: onRemove, removeLabel, selected, defaultSelected, onSelectedChange, disabled"],
+  "dependencies": [],
+  "covers": ["Tag", "Chip"],
+  "related": ["badge"]
+}

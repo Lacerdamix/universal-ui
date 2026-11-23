@@ -1,0 +1,12 @@
+{
+  "name": "stepper",
+  "title": "Stepper",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Etapas de um fluxo, na horizontal ou na vertical, com estado concluída, atual e pendente mostrado por ícone, número e texto para leitor de tela. Etapas concluídas podem virar botões para voltar.",
+  "exports": ["Stepper"],
+  "props": ["steps: {label, description}", "current (começa em 0)", "orientation: horizontal|vertical", "onStepClick", "labels"],
+  "dependencies": [],
+  "covers": ["Stepper"],
+  "related": ["breadcrumbs", "timeline"]
+}

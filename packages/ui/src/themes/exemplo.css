@@ -1,0 +1,42 @@
+/* Tema FICTÍCIO, só para demonstrar que a mesma estrutura aceita outra identidade.
+   Não é a marca de nenhum produto. Copie _modelo.css para criar um tema real. */
+[data-theme="exemplo"] {
+  --uui-background: #fbfaff;
+  --uui-foreground: #1e1b4b;
+  --uui-surface: #f3f1ff;
+  --uui-surface-elevated: #ffffff;
+  --uui-primary: #5b21b6;
+  --uui-primary-foreground: #ffffff;
+  --uui-secondary: #ede9fe;
+  --uui-secondary-foreground: #1e1b4b;
+  --uui-muted: #f1eefc;
+  --uui-muted-foreground: #5b5687;
+  --uui-accent: #e4defc;
+  --uui-accent-foreground: #1e1b4b;
+  --uui-border: #ddd6fe;
+  --uui-border-strong: #7c75b5;
+  --uui-focus-ring: #5b21b6;
+  --uui-font-heading: Georgia, "Times New Roman", serif;
+  --uui-radius-sm: 0.5rem;
+  --uui-radius-md: 0.75rem;
+  --uui-radius-lg: 1rem;
+  --uui-radius-xl: 1.5rem;
+}
+
+[data-theme="exemplo"][data-mode="dark"] {
+  --uui-background: #0f0b1f;
+  --uui-foreground: #ede9fe;
+  --uui-surface: #17122b;
+  --uui-surface-elevated: #201a3a;
+  --uui-primary: #a78bfa;
+  --uui-primary-foreground: #1e1b4b;
+  --uui-secondary: #2a2350;
+  --uui-secondary-foreground: #ede9fe;
+  --uui-muted: #1d1736;
+  --uui-muted-foreground: #a5a0cf;
+  --uui-accent: #322a5e;
+  --uui-accent-foreground: #ede9fe;
+  --uui-border: #322a5e;
+  --uui-border-strong: #7c75b5;
+  --uui-focus-ring: #c4b5fd;
+}

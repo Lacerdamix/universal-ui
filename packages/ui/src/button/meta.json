@@ -1,0 +1,12 @@
+{
+  "name": "button",
+  "title": "Button",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Botão de ação com variantes, tamanhos, estado de carregamento e versão só com ícone. Vira link com `render`.",
+  "exports": ["Button", "IconButton", "buttonVariants"],
+  "props": ["variant: primary|secondary|outline|ghost|danger|link", "size: sm|md|lg", "loading", "disabled", "render"],
+  "dependencies": ["@base-ui/react", "class-variance-authority"],
+  "covers": ["Button", "Icon Button"],
+  "related": ["dialog", "field"]
+}

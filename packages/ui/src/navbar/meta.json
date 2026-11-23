@@ -1,0 +1,13 @@
+{
+  "name": "navbar",
+  "title": "Navbar",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Barra de site institucional com logo, links e ação. No celular os links e a ação ficam atrás de um botão de menu; Esc fecha e devolve o foco. Links aceitam o Link do roteador por `render`.",
+  "exports": ["Navbar", "NavbarLink"],
+  "props": ["Navbar: logo, action, label, menuLabel, sticky", "NavbarLink: href, current, render"],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["button"],
+  "covers": ["Navbar"],
+  "related": ["app-shell", "bottom-navigation"]
+}

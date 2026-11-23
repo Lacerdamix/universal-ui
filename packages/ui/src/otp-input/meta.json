@@ -1,0 +1,27 @@
+{
+  "name": "otp-input",
+  "title": "OtpInput",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Código de verificação em casas separadas: avança ao digitar, aceita colar o código inteiro, navega por setas e pede o preenchimento automático do SMS (autocomplete one-time-code). Não confere o código; com React Hook Form use Controller.",
+  "exports": ["OtpInput"],
+  "props": [
+    "length (padrão 6)",
+    "value / defaultValue / onValueChange",
+    "onValueComplete",
+    "validationType: numeric|alpha|alphanumeric|none",
+    "mask",
+    "autoSubmit",
+    "name",
+    "disabled",
+    "readOnly",
+    "required",
+    "invalid",
+    "size: md|lg",
+    "slotLabel"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["field"],
+  "covers": ["OTP Input"],
+  "related": ["field", "input"]
+}

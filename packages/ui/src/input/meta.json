@@ -1,0 +1,13 @@
+{
+  "name": "input",
+  "title": "Input",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Campo de texto nativo com tamanhos e estados (hover, foco, inválido, somente leitura, desabilitado). Liga-se sozinho ao Field em volta.",
+  "exports": ["Input", "inputClasses", "inputSizes"],
+  "props": ["size: sm|md|lg", "invalid", "todos os atributos de <input>"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Input"],
+  "related": ["field"]
+}

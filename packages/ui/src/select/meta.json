@@ -1,0 +1,13 @@
+{
+  "name": "select",
+  "title": "Select",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Select nativo estilizado com placeholder, seta e tamanhos. Usa <option> e <optgroup> comuns, abre o seletor do sistema no celular e funciona com `register` do React Hook Form.",
+  "exports": ["Select"],
+  "props": ["placeholder", "size: sm|md|lg", "invalid", "todos os atributos de <select> (menos multiple)"],
+  "dependencies": [],
+  "uses": ["field"],
+  "covers": ["Select"],
+  "related": ["field", "combobox", "radio-group"]
+}

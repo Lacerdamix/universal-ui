@@ -1,0 +1,13 @@
+{
+  "name": "search-input",
+  "title": "SearchInput",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Campo de busca (<input type=\"search\">) com lupa e botão de limpar nomeado, que só aparece quando há texto. Devolve o texto pelo onChange; não filtra nem busca nada.",
+  "exports": ["SearchInput"],
+  "props": ["clearLabel", "onClear", "size: sm|md|lg", "invalid", "todos os atributos de <input>"],
+  "dependencies": [],
+  "uses": ["input", "field"],
+  "covers": ["Search Input"],
+  "related": ["input", "combobox"]
+}

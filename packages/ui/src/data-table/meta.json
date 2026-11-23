@@ -1,0 +1,39 @@
+{
+  "name": "data-table",
+  "title": "DataTable",
+  "category": "tabelas",
+  "status": "estavel",
+  "description": "Tabela de dados com busca, ordenação, paginação, seleção, ações em lote e estados de carregando, vazio e erro. Funciona no cliente ou no modo servidor (`manual`), sem conhecer API nem permissão.",
+  "exports": ["DataTable"],
+  "props": [
+    "label",
+    "data",
+    "columns: {id, header, accessor, cell, sortable, searchable, align}",
+    "getRowId",
+    "searchable / search / onSearchChange",
+    "sorting / onSortingChange",
+    "pageSize / pageSizeOptions / pagination / onPaginationChange",
+    "manual + rowCount (modo servidor)",
+    "selectable / selection / onSelectionChange / bulkActions",
+    "loading",
+    "error",
+    "empty",
+    "toolbar",
+    "labels"
+  ],
+  "dependencies": ["@tanstack/react-table"],
+  "uses": ["table", "pagination", "input"],
+  "covers": [
+    "Data Table",
+    "Sortable Table",
+    "Searchable Table",
+    "Selectable Rows",
+    "Bulk Actions",
+    "Server-Side Pagination",
+    "Table Toolbar",
+    "Table Loading State",
+    "Table Empty State",
+    "Table Error State"
+  ],
+  "related": ["table", "pagination"]
+}

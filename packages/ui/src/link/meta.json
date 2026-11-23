@@ -1,0 +1,12 @@
+{
+  "name": "link",
+  "title": "Link",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Link de texto sempre sublinhado. Com `external` abre em nova aba, mostra ícone e avisa o leitor de tela. Vira o link do roteador com `render`.",
+  "exports": ["Link"],
+  "props": ["external", "externalLabel", "render", "todos os atributos de <a>"],
+  "dependencies": ["@base-ui/react"],
+  "covers": ["Link"],
+  "related": ["button"]
+}

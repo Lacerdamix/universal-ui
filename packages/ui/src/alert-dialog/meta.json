@@ -1,0 +1,28 @@
+{
+  "name": "alert-dialog",
+  "title": "Alert Dialog",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Confirmação que exige resposta: não fecha clicando fora, tem título, descrição, ação e cancelar. Reaproveita a janela e as classes do Dialog.",
+  "exports": [
+    "AlertDialog",
+    "AlertDialogTrigger",
+    "AlertDialogContent",
+    "AlertDialogTitle",
+    "AlertDialogDescription",
+    "AlertDialogFooter",
+    "AlertDialogCancel",
+    "AlertDialogAction"
+  ],
+  "props": [
+    "AlertDialog: open, defaultOpen, onOpenChange",
+    "AlertDialogContent: size sm|md|lg",
+    "AlertDialogAction: variant primary|danger, size",
+    "AlertDialogCancel: size",
+    "AlertDialogTrigger: render"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": ["dialog", "button"],
+  "covers": ["Alert Dialog"],
+  "related": ["dialog", "button"]
+}

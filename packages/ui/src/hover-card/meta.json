@@ -1,0 +1,17 @@
+{
+  "name": "hover-card",
+  "title": "Hover Card",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Cartão de prévia de um link, que aparece ao passar o mouse ou focar pelo teclado. Complemento visual: não entra na leitura de tela nem abre por toque.",
+  "exports": ["HoverCard", "HoverCardTrigger", "HoverCardContent"],
+  "props": [
+    "HoverCard: open, defaultOpen, onOpenChange",
+    "HoverCardTrigger: href, delay, closeDelay, render",
+    "HoverCardContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Hover Card"],
+  "related": ["popover", "tooltip"]
+}

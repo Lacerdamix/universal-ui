@@ -1,0 +1,18 @@
+{
+  "name": "tooltip",
+  "title": "Tooltip",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Rótulo visual que aparece ao passar o mouse ou focar pelo teclado, com provider de atraso, posição e seta. Não abre por toque.",
+  "exports": ["TooltipProvider", "Tooltip", "TooltipTrigger", "TooltipContent"],
+  "props": [
+    "TooltipProvider: delay, closeDelay, timeout",
+    "Tooltip: open, defaultOpen, onOpenChange, disabled",
+    "TooltipTrigger: render, delay, closeDelay",
+    "TooltipContent: side top|bottom|left|right, align start|center|end, sideOffset, arrow"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Tooltip"],
+  "related": ["popover", "hover-card", "button"]
+}

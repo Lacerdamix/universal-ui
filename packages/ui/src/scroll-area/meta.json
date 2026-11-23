@@ -1,0 +1,13 @@
+{
+  "name": "scroll-area",
+  "title": "Scroll Area",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Área de rolagem com rolagem nativa (roda, toque, teclado) e barra estilizada, vertical, horizontal ou ambas, que aparece ao passar o mouse ou rolar.",
+  "exports": ["ScrollArea"],
+  "props": ["orientation: vertical|horizontal|both", "label", "viewportRef", "className/style para a altura"],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Scroll Area"],
+  "related": ["dialog", "drawer"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "field",
+  "title": "Field",
+  "category": "formularios",
+  "status": "estavel",
+  "description": "Liga label, texto de ajuda e mensagem de erro a um controle (id, aria-describedby, aria-invalid). Recebe o erro do React Hook Form; não valida nada.",
+  "exports": ["Field", "useFieldControl"],
+  "props": ["label", "description", "error", "required", "disabled", "hideLabel"],
+  "dependencies": [],
+  "covers": ["Form Field", "Validation Message"],
+  "related": ["input"]
+}

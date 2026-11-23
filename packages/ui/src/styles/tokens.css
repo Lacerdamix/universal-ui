@@ -1,0 +1,176 @@
+/* Tokens globais da biblioteca.
+   Componentes só leem variáveis --uui-*. Temas só sobrescrevem variáveis.
+   data-theme, data-mode e data-density ficam no MESMO elemento (em geral <html>).
+   :where() mantém especificidade zero para qualquer tema vencer sem !important. */
+
+:where(:root, [data-theme]) {
+  color-scheme: light;
+
+  /* Cor */
+  --uui-background: #ffffff;
+  --uui-foreground: #18181b;
+  --uui-surface: #fafafa;
+  --uui-surface-elevated: #ffffff;
+  --uui-primary: #18181b;
+  --uui-primary-foreground: #fafafa;
+  --uui-secondary: #f4f4f5;
+  --uui-secondary-foreground: #18181b;
+  --uui-muted: #f4f4f5;
+  --uui-muted-foreground: #5f5f67;
+  --uui-accent: #ececee;
+  --uui-accent-foreground: #18181b;
+  --uui-border: #e4e4e7;
+  --uui-border-strong: #8a8a93; /* borda de controle: 3:1 sobre o fundo (WCAG 1.4.11) */
+  --uui-focus-ring: #2563eb;
+  --uui-link: var(--uui-primary);
+  --uui-overlay: rgb(0 0 0 / 0.5);
+
+  --uui-success: #15803d;
+  --uui-success-foreground: #ffffff;
+  --uui-success-subtle: #dcfce7;
+  --uui-warning: #a16207;
+  --uui-warning-foreground: #ffffff;
+  --uui-warning-subtle: #fef3c7;
+  --uui-error: #b91c1c;
+  --uui-error-foreground: #ffffff;
+  --uui-error-subtle: #fee2e2;
+  --uui-info: #1d4ed8;
+  --uui-info-foreground: #ffffff;
+  --uui-info-subtle: #dbeafe;
+
+  /* Tipografia */
+  --uui-font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --uui-font-heading: var(--uui-font-sans);
+  --uui-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --uui-text-xs: 0.75rem;
+  --uui-text-sm: 0.875rem;
+  --uui-text-md: 1rem;
+  --uui-text-lg: 1.125rem;
+  --uui-text-xl: 1.25rem;
+  --uui-text-2xl: 1.5rem;
+  --uui-text-3xl: 1.875rem;
+  --uui-leading: 1.5;
+  --uui-leading-tight: 1.25;
+  --uui-weight-normal: 400;
+  --uui-weight-medium: 500;
+  --uui-weight-bold: 600;
+  --uui-weight-heading: 600;
+
+  /* Espaço (escala de 4px) */
+  --uui-space-1: 0.25rem;
+  --uui-space-2: 0.5rem;
+  --uui-space-3: 0.75rem;
+  --uui-space-4: 1rem;
+  --uui-space-5: 1.25rem;
+  --uui-space-6: 1.5rem;
+  --uui-space-8: 2rem;
+  --uui-space-10: 2.5rem;
+  --uui-space-12: 3rem;
+  --uui-space-16: 4rem;
+
+  /* Forma */
+  --uui-radius-sm: 0.25rem;
+  --uui-radius-md: 0.375rem;
+  --uui-radius-lg: 0.5rem;
+  --uui-radius-xl: 0.75rem;
+  --uui-radius-full: 9999px;
+  --uui-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --uui-shadow-md: 0 4px 12px rgb(0 0 0 / 0.1);
+  --uui-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.16);
+
+  /* Movimento */
+  --uui-duration-fast: 120ms;
+  --uui-duration: 200ms;
+  --uui-duration-slow: 320ms;
+  --uui-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Camadas */
+  --uui-z-sticky: 1100;
+  --uui-z-overlay: 1300;
+  --uui-z-modal: 1400;
+  --uui-z-popover: 1500;
+  --uui-z-toast: 1600;
+  --uui-z-tooltip: 1700;
+
+  /* Densidade: default */
+  --uui-control-height: 2.5rem;
+  --uui-control-height-sm: 2rem;
+  --uui-control-height-lg: 3rem;
+  --uui-control-padding: 0.75rem;
+  --uui-cell-padding-y: 0.75rem;
+  --uui-cell-padding-x: 1rem;
+  --uui-gap: 1rem;
+}
+
+:where([data-mode="dark"]) {
+  color-scheme: dark;
+  --uui-background: #09090b;
+  --uui-foreground: #fafafa;
+  --uui-surface: #131316;
+  --uui-surface-elevated: #1c1c20;
+  --uui-primary: #fafafa;
+  --uui-primary-foreground: #18181b;
+  --uui-secondary: #27272a;
+  --uui-secondary-foreground: #fafafa;
+  --uui-muted: #1f1f23;
+  --uui-muted-foreground: #a1a1aa;
+  --uui-accent: #2e2e33;
+  --uui-accent-foreground: #fafafa;
+  --uui-border: #2e2e33;
+  --uui-border-strong: #71717a;
+  --uui-focus-ring: #60a5fa;
+  --uui-overlay: rgb(0 0 0 / 0.7);
+
+  --uui-success: #4ade80;
+  --uui-success-foreground: #052e16;
+  --uui-success-subtle: #0d3320;
+  --uui-warning: #facc15;
+  --uui-warning-foreground: #422006;
+  --uui-warning-subtle: #3a2a05;
+  --uui-error: #f87171;
+  --uui-error-foreground: #450a0a;
+  --uui-error-subtle: #3f1212;
+  --uui-info: #60a5fa;
+  --uui-info-foreground: #0b1b3f;
+  --uui-info-subtle: #10244d;
+
+  --uui-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.5);
+  --uui-shadow-md: 0 4px 12px rgb(0 0 0 / 0.6);
+  --uui-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.7);
+}
+
+/* Densidade: um ERP (compact) não respira como uma landing page (comfortable). */
+:where([data-density="compact"]) {
+  --uui-control-height: 2rem;
+  --uui-control-height-sm: 1.75rem;
+  --uui-control-height-lg: 2.5rem;
+  --uui-control-padding: 0.5rem;
+  --uui-cell-padding-y: 0.375rem;
+  --uui-cell-padding-x: 0.625rem;
+  --uui-gap: 0.625rem;
+}
+
+:where([data-density="comfortable"]) {
+  --uui-control-height: 2.75rem;
+  --uui-control-height-sm: 2.25rem;
+  --uui-control-height-lg: 3.5rem;
+  --uui-control-padding: 1rem;
+  --uui-cell-padding-y: 1rem;
+  --uui-cell-padding-x: 1.25rem;
+  --uui-gap: 1.5rem;
+}
+
+/* Um único ponto desliga as transições de toda a biblioteca. */
+@media (prefers-reduced-motion: reduce) {
+  :where(:root, [data-theme], [data-mode]) {
+    --uui-duration-fast: 0ms;
+    --uui-duration: 0ms;
+    --uui-duration-slow: 0ms;
+  }
+}
+
+@keyframes uui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

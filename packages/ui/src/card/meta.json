@@ -1,0 +1,12 @@
+{
+  "name": "card",
+  "title": "Card",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Superfície que agrupa um assunto, montada com cabeçalho, título, descrição, corpo e rodapé de ações. O nível do título muda com `render`.",
+  "exports": ["Card", "CardHeader", "CardTitle", "CardDescription", "CardContent", "CardFooter"],
+  "props": ["CardTitle: render (padrão <h3>)", "todas as partes: className e atributos do elemento"],
+  "dependencies": ["@base-ui/react"],
+  "covers": [],
+  "related": ["separator", "button"]
+}

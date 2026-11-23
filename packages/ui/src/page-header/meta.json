@@ -1,0 +1,12 @@
+{
+  "name": "page-header",
+  "title": "PageHeader",
+  "category": "navegacao",
+  "status": "estavel",
+  "description": "Cabeçalho de página (trilha, título, descrição, ações) e cabeçalho de seção. As ações descem para a linha de baixo quando o espaço é estreito.",
+  "exports": ["PageHeader", "SectionHeader"],
+  "props": ["PageHeader: title, description, breadcrumbs, actions, as h1..h6", "SectionHeader: title, description, actions, as h1..h6"],
+  "dependencies": [],
+  "covers": ["Page Header", "Section Header"],
+  "related": ["breadcrumbs", "action-bar"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "drawer",
+  "title": "Drawer",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "Painel que sai da direita, da esquerda ou de baixo (folha inferior no celular), com título, corpo rolável e rodapé. Foco preso, Esc, clique fora e arrasto para fechar.",
+  "exports": ["Drawer", "DrawerTrigger", "DrawerContent", "DrawerTitle", "DrawerDescription", "DrawerBody", "DrawerFooter", "DrawerClose"],
+  "props": [
+    "Drawer: side right|left|bottom, open, defaultOpen, onOpenChange, modal",
+    "DrawerContent: size sm|md|lg, closeLabel",
+    "DrawerTrigger/DrawerClose: render"
+  ],
+  "dependencies": ["@base-ui/react"],
+  "uses": [],
+  "covers": ["Drawer", "Sheet"],
+  "related": ["dialog", "button"]
+}

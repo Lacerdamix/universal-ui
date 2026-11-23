@@ -1,0 +1,13 @@
+{
+  "name": "button-group",
+  "title": "Button Group",
+  "category": "fundamentais",
+  "status": "estavel",
+  "description": "ButtonGroup une botões relacionados num role=\"group\" nomeado, horizontal ou vertical. ToggleButton é o Button de liga e desliga (aria-pressed), controlado ou não.",
+  "exports": ["ButtonGroup", "ToggleButton"],
+  "props": ["ButtonGroup: orientation horizontal|vertical, aria-label", "ToggleButton: pressed, defaultPressed, onPressedChange, mais as props de Button"],
+  "dependencies": [],
+  "uses": ["button"],
+  "covers": ["Button Group", "Toggle Button"],
+  "related": ["button", "tag"]
+}
