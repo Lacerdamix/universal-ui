@@ -75,3 +75,12 @@ Como instalar em cada sistema (pacote ou registry) está em [docs/REGISTRY.md](d
 | `CLAUDE.md`                         | Regras para o Claude neste repositório e nos sistemas consumidores                    |
 
 Para criar ou alterar componente: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Plugin do Claude Code
+
+O plugin `uui` (em `plugins/uui`) ensina o Claude a instalar a biblioteca num sistema e listar as telas candidatas à troca. Use `/uui:usar` ou peça em linguagem natural.
+
+```
+/plugin marketplace add ~/GitHub/universal-ui
+/plugin install uui@universal-ui
+```

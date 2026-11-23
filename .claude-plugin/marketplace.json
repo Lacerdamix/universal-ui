@@ -1,0 +1,11 @@
+{
+  "name": "universal-ui",
+  "owner": { "name": "Lacerdamix" },
+  "plugins": [
+    {
+      "name": "uui",
+      "source": "./plugins/uui",
+      "description": "Instala e usa a biblioteca @lacerdamix/ui em qualquer sistema React do dono."
+    }
+  ]
+}
