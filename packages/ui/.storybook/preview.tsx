@@ -17,6 +17,7 @@ const preview: Preview = {
           { value: "universal", title: "Universal" },
           { value: "bn", title: "BN Institutional" },
           { value: "exemplo", title: "Exemplo (fictício)" },
+          { value: "kids", title: "BN Kids" },
         ],
         dynamicTitle: true,
       },

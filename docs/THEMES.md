@@ -9,6 +9,7 @@ Um tema é um arquivo CSS que sobrescreve variáveis `--uui-*` dentro de `[data-
 | Universal Light / Dark | `universal` (ou nenhum) | Pronto                  | Neutro, definido nesta biblioteca                                                                                                                        |
 | BN Institutional       | `bn`                    | Pronto (claro e escuro) | Manual da marca v1.0.0, em `~/Marca-Boas-Novas`                                                                                                          |
 | Exemplo                | `exemplo`               | Pronto, **fictício**    | Só demonstra troca de identidade                                                                                                                         |
+| BN Kids                | `kids`                  | Pronto (claro e escuro) | Briefing do BN Kids (05/12/2026) e o SVG colorido original do Kids: Verde `#227640`, Azul `#0069EC`, Roxo `#920FEA`; fonte Aktiv Grotesk (paga, não vem no pacote). Ministério com `data-kids-mode="ministerio"` |
 | BN Serve               | —                       | Aguardando identidade   | Há material em `~/GitHub/ServeBN` (`design/`, `brief-idv-mockup-app-voluntarios.md`); falta você indicar a paleta oficial                                |
 | BN Core / BN Hub       | —                       | Aguardando identidade   | Não encontrei arquivo de identidade próprio                                                                                                              |
 | BN Care                | —                       | Aguardando identidade   | Há pasta "BN Care · Identidade visual" em `~/GitHub/BN-Care`; falta confirmar que é a oficial                                                            |
@@ -33,6 +34,16 @@ Nada foi inventado para os temas pendentes. Enquanto não existirem, esses siste
 - Derivados, que não estão no manual: `surface`, `muted`, `accent` e `border` são misturas das cores oficiais. Cores de estado (sucesso, alerta, erro, info) são as universais.
 - As fontes são pagas e **não** vêm no pacote. A aplicação carrega `~/Marca-Boas-Novas/web/tokens.css` (que traz os `@font-face`). Antes de publicar site aberto, confirme a licença de uso na web.
 - No modo escuro, verde sobre preto dá 3,9:1, abaixo do mínimo para texto pequeno; por isso os links usam a cor do texto.
+
+## Sobre o tema Kids
+
+- Oficiais: Verde `#227640` (modo Família, padrão), Azul `#0069EC` (modo Ministério) e Roxo `#920FEA` (só conteúdo e destaque, nunca ação). Conferidos no SVG colorido original do Kids.
+- Modo do app: `data-kids-mode="ministerio"` no `<html>`, junto do `data-theme="kids"`, troca a cor principal para o azul. Sem o atributo, vale o verde.
+- Derivados, que não são oficiais: fundo, cartões, texto de apoio, realce e bordas. O aviso (`--uui-warning`) é mais escuro que o universal no claro, para o texto de aviso passar 4,5:1 sobre o fundo suave.
+- `--kids-green`, `--kids-blue`, `--kids-purple` e as versões `-subtle` existem para peças que só o Kids tem; nenhum componente da biblioteca as usa.
+- Fonte: só o nome da família "Aktiv Grotesk", com a pilha do sistema como reserva. Os arquivos são pagos e ficam no app.
+- No escuro, as três cores passam como fundo com texto branco, mas não como texto sobre o fundo escuro (3,1 a 3,8:1): links e foco usam a cor do texto.
+- Os pares de contraste dos quatro blocos (Família e Ministério, claro e escuro) são testados em `src/test/tema-kids.test.ts`.
 
 ## Tema por região
 
