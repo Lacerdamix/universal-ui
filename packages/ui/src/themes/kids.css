@@ -1,0 +1,106 @@
+/* Tema BN Kids (ministério infantil da Boas Novas Church).
+   Oficiais (briefing do BN Kids, 05/12/2026, conferidos no SVG colorido original): Verde #227640, Azul #0069EC, Roxo #920FEA.
+   Fonte: Aktiv Grotesk, a da marca (decisão do João em 05/12/2026). É paga e NÃO vem neste pacote: a aplicação
+   carrega os arquivos dela; sem eles, vale a pilha de fontes do sistema.
+   Derivados (não são oficiais): fundo, cartões, texto de apoio, realce e bordas, tirados das cores oficiais com pouca saturação.
+   Modo do app: Família usa o verde (padrão); Ministério usa o azul com data-kids-mode="ministerio" no <html>, junto do tema,
+   para as janelas em portal seguirem a mesma cor. O roxo fica para conteúdo e destaque, nunca para ação.
+   Os pares de contraste são conferidos em src/test/tema-kids.test.ts. */
+[data-theme="kids"] {
+  --uui-background: #f4f7f5;
+  --uui-foreground: #14211a;
+  --uui-surface: #ffffff;
+  --uui-surface-elevated: #ffffff;
+  --uui-primary: #227640;
+  --uui-primary-foreground: #ffffff;
+  --uui-secondary: #e6ede8;
+  --uui-secondary-foreground: #14211a;
+  --uui-muted: #ecf1ee;
+  --uui-muted-foreground: #4f5d55;
+  --uui-accent: #e2f0e7;
+  --uui-accent-foreground: #14211a;
+  --uui-border: #d9e1dc;
+  --uui-border-strong: #76857b;
+  --uui-focus-ring: #0069ec;
+  /* Aviso mais escuro que o universal: o texto de aviso sobre o fundo suave precisa de 4,5:1. */
+  --uui-warning: #8f5606;
+  --uui-font-sans: "Aktiv Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --uui-font-heading: var(--uui-font-sans);
+  --uui-weight-heading: 650;
+  --uui-radius-sm: 0.375rem;
+  --uui-radius-md: 0.625rem;
+  --uui-radius-lg: 0.875rem;
+  --uui-radius-xl: 1.25rem;
+  --uui-shadow-sm: 0 1px 2px rgb(20 33 26 / 0.06);
+  --uui-shadow-md: 0 6px 16px rgb(20 33 26 / 0.08);
+  --uui-shadow-lg: 0 16px 40px rgb(20 33 26 / 0.14);
+
+  /* Cores da marca para as peças que só o Kids tem (conteúdo, faixa etária). Nenhum componente da biblioteca as usa. */
+  --kids-green: #227640;
+  --kids-green-subtle: #e2f0e7;
+  --kids-blue: #0069ec;
+  --kids-blue-subtle: #eef5ff;
+  --kids-purple: #920fea;
+  --kids-purple-subtle: #f3e8fd;
+}
+
+[data-theme="kids"][data-kids-mode="ministerio"] {
+  --uui-background: #f4f6f9;
+  --uui-primary: #0069ec;
+  --uui-primary-foreground: #ffffff;
+  --uui-secondary: #e6ebf2;
+  --uui-muted: #ecf0f5;
+  --uui-muted-foreground: #4f5863;
+  --uui-accent: #eef5ff;
+  --uui-border: #d9dfe7;
+  --uui-border-strong: #76808c;
+  --uui-focus-ring: #920fea;
+}
+
+/* Escuro: as cores oficiais ficam como fundo de botão e marcação, com texto branco (todas passam 4,5:1).
+   Como texto sobre fundo escuro elas não passam (3,1 a 3,8:1), por isso links e foco usam a cor do texto. */
+[data-theme="kids"][data-mode="dark"] {
+  --uui-background: #0d1511;
+  --uui-foreground: #eef3ef;
+  --uui-surface: #141e18;
+  --uui-surface-elevated: #1b2620;
+  --uui-primary: #227640;
+  --uui-primary-foreground: #ffffff;
+  --uui-secondary: #23302a;
+  --uui-secondary-foreground: #eef3ef;
+  --uui-muted: #1a241e;
+  --uui-muted-foreground: #a9b6ae;
+  --uui-accent: #173523;
+  --uui-accent-foreground: #eef3ef;
+  --uui-border: #2c3a32;
+  --uui-border-strong: #7d8f84;
+  --uui-focus-ring: #eef3ef;
+  --uui-link: #eef3ef;
+  /* O bloco claro troca o aviso e as sombras; no escuro voltam os valores do universal escuro. */
+  --uui-warning: #facc15;
+  --uui-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.5);
+  --uui-shadow-md: 0 4px 12px rgb(0 0 0 / 0.6);
+  --uui-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.7);
+  --kids-green-subtle: #173523;
+  --kids-blue-subtle: #13284a;
+  --kids-purple-subtle: #2e1547;
+}
+
+[data-theme="kids"][data-mode="dark"][data-kids-mode="ministerio"] {
+  --uui-background: #0d1219;
+  --uui-foreground: #eef2f7;
+  --uui-surface: #141a23;
+  --uui-surface-elevated: #1b222d;
+  --uui-primary: #0069ec;
+  --uui-primary-foreground: #ffffff;
+  --uui-secondary: #232b37;
+  --uui-secondary-foreground: #eef2f7;
+  --uui-muted: #1a212b;
+  --uui-muted-foreground: #a9b2be;
+  --uui-accent: #13284a;
+  --uui-accent-foreground: #eef2f7;
+  --uui-border: #2c3542;
+  --uui-border-strong: #7d8897;
+  --uui-focus-ring: #eef2f7;
+  --uui-link: #eef2f7;
+}

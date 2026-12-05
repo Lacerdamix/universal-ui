@@ -1,0 +1,19 @@
+{
+  "name": "mode-toggle",
+  "title": "Mode Toggle",
+  "category": "navegacao",
+  "status": "experimental",
+  "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor.",
+  "exports": ["ModeToggle"],
+  "props": [
+    "options: { value, label, icon? }[] (menos de dois: não renderiza)",
+    "value",
+    "onValueChange(value)",
+    "variant full|compact",
+    "label (nome do grupo, padrão \"Modo do aplicativo\")"
+  ],
+  "dependencies": [],
+  "uses": [],
+  "covers": [],
+  "related": ["button-group", "tabs", "navbar"]
+}

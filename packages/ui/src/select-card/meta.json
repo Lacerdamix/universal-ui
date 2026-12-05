@@ -1,0 +1,20 @@
+{
+  "name": "select-card",
+  "title": "Select Card",
+  "category": "formularios",
+  "status": "experimental",
+  "description": "Cartão inteiro tocável para escolher, com checkbox ou radio nativo por baixo (teclado, formulário e `register` funcionam). Título é o nome acessível; descrição vira ajuda. Marcado ganha borda, realce e o sinal na caixa, nunca só cor. Bom para listas curtas no celular, como escolher as crianças no check-in.",
+  "exports": ["SelectCard"],
+  "props": [
+    "type checkbox|radio",
+    "title (nome acessível)",
+    "description",
+    "media (foto, avatar ou ícone)",
+    "trailing (conteúdo à direita, sem botões)",
+    "todos os atributos de <input> (checked, defaultChecked, name, value, disabled, onChange)"
+  ],
+  "dependencies": [],
+  "uses": [],
+  "covers": [],
+  "related": ["checkbox", "radio-group", "card"]
+}

@@ -2,7 +2,7 @@
 
 GERADO por `pnpm gen` a partir dos `meta.json`. Não edite à mão.
 
-**55 componentes implementados**, cobrindo 88 dos 299 itens do catálogo pedido (88 como estável).
+**57 componentes implementados**, cobrindo 88 dos 299 itens do catálogo pedido (88 como estável).
 
 Status possíveis: planejado, em-desenvolvimento, experimental, estavel, depreciado. Só é "estavel" o que tem código, história e teste (o `pnpm gen --check` barra o resto).
 
@@ -32,6 +32,7 @@ Status possíveis: planejado, em-desenvolvimento, experimental, estavel, depreci
 | [RadioGroup](../packages/ui/src/radio-group/radio-group.tsx) | estavel | `RadioGroup`, `Radio` | Grupo de opções exclusivas com radios nativos: fieldset com legend, ajuda e erro, orientação vertical ou horizontal. Funciona com `register` do React Hook Form em cada Radio ou controlado por `value`. |
 | [SearchInput](../packages/ui/src/search-input/search-input.tsx) | estavel | `SearchInput` | Campo de busca (<input type="search">) com lupa e botão de limpar nomeado, que só aparece quando há texto. Devolve o texto pelo onChange; não filtra nem busca nada. |
 | [Select](../packages/ui/src/select/select.tsx) | estavel | `Select` | Select nativo estilizado com placeholder, seta e tamanhos. Usa <option> e <optgroup> comuns, abre o seletor do sistema no celular e funciona com `register` do React Hook Form. |
+| [Select Card](../packages/ui/src/select-card/select-card.tsx) | experimental | `SelectCard` | Cartão inteiro tocável para escolher, com checkbox ou radio nativo por baixo (teclado, formulário e `register` funcionam). Título é o nome acessível; descrição vira ajuda. Marcado ganha borda, realce e o sinal na caixa, nunca só cor. Bom para listas curtas no celular, como escolher as crianças no check-in. |
 | [Slider](../packages/ui/src/slider/slider.tsx) | estavel | `Slider` | Controle deslizante de valor único ou de intervalo com dois polegares (passe [início, fim]). Teclado, mínimo, máximo, passo, valor formatado e envio nativo pelo name. Com React Hook Form use Controller. |
 | [Switch](../packages/ui/src/switch/switch.tsx) | estavel | `Switch` | Chave liga/desliga: checkbox nativo com role="switch", rótulo (children) e descrição. Funciona com `register` do React Hook Form e liga-se ao Field em volta. |
 | [Textarea](../packages/ui/src/textarea/textarea.tsx) | estavel | `Textarea` | Campo de texto longo nativo com os mesmos estados do Input e altura automática opcional (`autoResize`). Liga-se sozinho ao Field em volta. |
@@ -75,6 +76,7 @@ Status possíveis: planejado, em-desenvolvimento, experimental, estavel, depreci
 | [Breadcrumbs](../packages/ui/src/breadcrumbs/breadcrumbs.tsx) | estavel | `Breadcrumbs`, `BreadcrumbItem` | Trilha de navegação em `nav`/`ol` com a página atual marcada. Em contêiner estreito os itens do meio viram um botão "…" que revela o caminho inteiro. |
 | [Context Menu](../packages/ui/src/context-menu/context-menu.tsx) | estavel | `ContextMenu`, `ContextMenuTrigger`, `ContextMenuContent`, `ContextMenuItem`, `ContextMenuLinkItem`, `ContextMenuCheckboxItem`, `ContextMenuRadioGroup`, `ContextMenuRadioItem`, `ContextMenuGroup`, `ContextMenuLabel`, `ContextMenuSeparator`, `ContextMenuShortcut` | Menu de contexto aberto por clique direito, toque longo ou teclado (tecla de menu, Shift+F10), na posição do ponteiro. Os itens são os mesmos do Menu. |
 | [Menu](../packages/ui/src/menu/menu.tsx) | estavel | `Menu`, `MenuTrigger`, `MenuContent`, `MenuItem`, `MenuLinkItem`, `MenuCheckboxItem`, `MenuRadioGroup`, `MenuRadioItem`, `MenuGroup`, `MenuLabel`, `MenuSeparator`, `MenuShortcut`, `menuPopupClass` | Menu suspenso com itens, links, separador, rótulo de grupo, itens de checkbox e radio, item destrutivo e atalho à direita. Navegação por setas e letras. |
+| [Mode Toggle](../packages/ui/src/mode-toggle/mode-toggle.tsx) | experimental | `ModeToggle` | Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor. |
 | [Navbar](../packages/ui/src/navbar/navbar.tsx) | estavel | `Navbar`, `NavbarLink` | Barra de site institucional com logo, links e ação. No celular os links e a ação ficam atrás de um botão de menu; Esc fecha e devolve o foco. Links aceitam o Link do roteador por `render`. |
 | [PageHeader](../packages/ui/src/page-header/page-header.tsx) | estavel | `PageHeader`, `SectionHeader` | Cabeçalho de página (trilha, título, descrição, ações) e cabeçalho de seção. As ações descem para a linha de baixo quando o espaço é estreito. |
 | [Pagination](../packages/ui/src/pagination/pagination.tsx) | estavel | `Pagination`, `pageRange` | Navegação entre páginas com anterior, próxima, números e reticências. No celular mostra só anterior, atual e próxima. |

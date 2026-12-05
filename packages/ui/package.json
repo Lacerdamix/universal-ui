@@ -127,6 +127,10 @@
       "types": "./dist/menu/menu.d.ts",
       "import": "./dist/menu/menu.js"
     },
+    "./mode-toggle": {
+      "types": "./dist/mode-toggle/mode-toggle.d.ts",
+      "import": "./dist/mode-toggle/mode-toggle.js"
+    },
     "./navbar": {
       "types": "./dist/navbar/navbar.d.ts",
       "import": "./dist/navbar/navbar.js"
@@ -174,6 +178,10 @@
     "./select": {
       "types": "./dist/select/select.d.ts",
       "import": "./dist/select/select.js"
+    },
+    "./select-card": {
+      "types": "./dist/select-card/select-card.d.ts",
+      "import": "./dist/select-card/select-card.js"
     },
     "./separator": {
       "types": "./dist/separator/separator.d.ts",
@@ -244,6 +252,7 @@
     "./tokens.css": "./dist/tokens.css",
     "./themes/bn.css": "./dist/themes/bn.css",
     "./themes/exemplo.css": "./dist/themes/exemplo.css",
+    "./themes/kids.css": "./dist/themes/kids.css",
     "./manifest.json": "./manifest.json",
     "./package.json": "./package.json"
   },

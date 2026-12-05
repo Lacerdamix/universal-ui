@@ -34,6 +34,11 @@
           "target": "components/uui/themes/exemplo.css"
         },
         {
+          "path": "packages/ui/src/themes/kids.css",
+          "type": "registry:file",
+          "target": "components/uui/themes/kids.css"
+        },
+        {
           "path": "packages/ui/src/utils/cn.ts",
           "type": "registry:file",
           "target": "components/uui/utils/cn.ts"
@@ -728,6 +733,29 @@
       }
     },
     {
+      "name": "mode-toggle",
+      "type": "registry:component",
+      "title": "Mode Toggle",
+      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/mode-toggle/mode-toggle.tsx",
+          "type": "registry:component",
+          "target": "components/uui/mode-toggle/mode-toggle.tsx"
+        }
+      ],
+      "meta": {
+        "status": "experimental"
+      }
+    },
+    {
       "name": "navbar",
       "type": "registry:component",
       "title": "Navbar",
@@ -1027,6 +1055,29 @@
       ],
       "meta": {
         "status": "estavel"
+      }
+    },
+    {
+      "name": "select-card",
+      "type": "registry:component",
+      "title": "Select Card",
+      "description": "Cartão inteiro tocável para escolher, com checkbox ou radio nativo por baixo (teclado, formulário e `register` funcionam). Título é o nome acessível; descrição vira ajuda. Marcado ganha borda, realce e o sinal na caixa, nunca só cor. Bom para listas curtas no celular, como escolher as crianças no check-in.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "formularios"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/select-card/select-card.tsx",
+          "type": "registry:component",
+          "target": "components/uui/select-card/select-card.tsx"
+        }
+      ],
+      "meta": {
+        "status": "experimental"
       }
     },
     {

@@ -7,13 +7,15 @@
     "semTailwind": "import \"@lacerdamix/ui/styles.css\";",
     "themes": [
       "@lacerdamix/ui/themes/bn.css",
-      "@lacerdamix/ui/themes/exemplo.css"
+      "@lacerdamix/ui/themes/exemplo.css",
+      "@lacerdamix/ui/themes/kids.css"
     ]
   },
   "themes": [
     "universal",
     "bn",
-    "exemplo"
+    "exemplo",
+    "kids"
   ],
   "components": [
     {
@@ -975,6 +977,35 @@
       "source": null
     },
     {
+      "name": "mode-toggle",
+      "title": "Mode Toggle",
+      "category": "navegacao",
+      "status": "experimental",
+      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor.",
+      "import": "import { ModeToggle } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/mode-toggle/mode-toggle.tsx",
+      "story": "packages/ui/src/mode-toggle/mode-toggle.stories.tsx",
+      "exports": [
+        "ModeToggle"
+      ],
+      "props": [
+        "options: { value, label, icon? }[] (menos de dois: não renderiza)",
+        "value",
+        "onValueChange(value)",
+        "variant full|compact",
+        "label (nome do grupo, padrão \"Modo do aplicativo\")"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "button-group",
+        "tabs",
+        "navbar"
+      ],
+      "covers": [],
+      "source": null
+    },
+    {
       "name": "navbar",
       "title": "Navbar",
       "category": "navegacao",
@@ -1378,6 +1409,36 @@
       "covers": [
         "Select"
       ],
+      "source": null
+    },
+    {
+      "name": "select-card",
+      "title": "Select Card",
+      "category": "formularios",
+      "status": "experimental",
+      "description": "Cartão inteiro tocável para escolher, com checkbox ou radio nativo por baixo (teclado, formulário e `register` funcionam). Título é o nome acessível; descrição vira ajuda. Marcado ganha borda, realce e o sinal na caixa, nunca só cor. Bom para listas curtas no celular, como escolher as crianças no check-in.",
+      "import": "import { SelectCard } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/select-card/select-card.tsx",
+      "story": "packages/ui/src/select-card/select-card.stories.tsx",
+      "exports": [
+        "SelectCard"
+      ],
+      "props": [
+        "type checkbox|radio",
+        "title (nome acessível)",
+        "description",
+        "media (foto, avatar ou ícone)",
+        "trailing (conteúdo à direita, sem botões)",
+        "todos os atributos de <input> (checked, defaultChecked, name, value, disabled, onChange)"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "checkbox",
+        "radio-group",
+        "card"
+      ],
+      "covers": [],
       "source": null
     },
     {
