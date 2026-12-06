@@ -12,7 +12,7 @@ const dois: ModeToggleOption<Modo>[] = [
   { value: "ministerio", label: "Ministério", icon: icone },
 ];
 
-function Controlado({ variant }: { variant?: "full" | "compact" }) {
+function Controlado({ variant }: { variant?: "full" | "compact" | "button" }) {
   const [modo, setModo] = useState<Modo>("familia");
   return <ModeToggle options={dois} value={modo} onValueChange={setModo} variant={variant} />;
 }
@@ -86,11 +86,36 @@ describe("ModeToggle", () => {
     expect(grupo.dataset.variant).toBe("full");
   });
 
+  it("no button, é um botão só com o modo atual e o próximo no nome", () => {
+    render(<ModeToggle options={dois} value="ministerio" onValueChange={() => {}} variant="button" />);
+    const botao = screen.getByRole("button", { name: "Modo do aplicativo: Ministério. Trocar para Família" });
+    expect(screen.getAllByRole("button")).toHaveLength(1);
+    expect(botao.textContent).toBe("Ministério");
+    expect(screen.queryByRole("group")).toBeNull();
+  });
+
+  it("no button, cada toque passa ao próximo modo e volta ao primeiro", async () => {
+    render(<Controlado variant="button" />);
+    await userEvent.click(screen.getByRole("button", { name: /Família\. Trocar para Ministério/ }));
+    await userEvent.click(screen.getByRole("button", { name: /Ministério\. Trocar para Família/ }));
+    expect(screen.getByRole("button", { name: /Família\. Trocar para Ministério/ })).toBeTruthy();
+  });
+
+  it("no button, aceita outro texto de ação e some com um modo só", () => {
+    const { container, rerender } = render(
+      <ModeToggle options={dois} value="familia" onValueChange={() => {}} variant="button" label="Modo" switchLabel={(n) => `Ir para ${n.label}`} />,
+    );
+    expect(screen.getByRole("button", { name: "Modo: Família. Ir para Ministério" })).toBeTruthy();
+    rerender(<ModeToggle options={[dois[0] as ModeToggleOption<Modo>]} value="familia" onValueChange={() => {}} variant="button" />);
+    expect(container.innerHTML).toBe("");
+  });
+
   it("não tem violações de acessibilidade", async () => {
     const { container } = render(
       <>
         <Controlado />
         <Controlado variant="compact" />
+        <Controlado variant="button" />
       </>,
     );
     await expectNoA11yViolations(container);

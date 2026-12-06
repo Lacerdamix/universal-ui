@@ -25,7 +25,7 @@ const meta = {
   title: "Navegação/ModeToggle",
   component: ModeToggle,
   args: { options: modos, value: "familia", onValueChange: () => {}, variant: "full" },
-  argTypes: { variant: { control: "inline-radio", options: ["full", "compact"] } },
+  argTypes: { variant: { control: "inline-radio", options: ["full", "compact", "button"] } },
   render: (args) => {
     const [valor, setValor] = useState(args.value);
     return (
@@ -43,6 +43,9 @@ export const Padrao: Story = {};
 
 /** Para a barra do topo do celular: o modo inativo mostra só o ícone. */
 export const Compacto: Story = { args: { variant: "compact" } };
+
+/** Botão simples na cor do modo: mostra o modo atual e troca a cada toque. Com o tema por modo, a cor diz onde a pessoa está. */
+export const Botao: Story = { args: { variant: "button" } };
 
 export const SemIcones: Story = {
   args: { options: modos.map(({ value, label }) => ({ value, label })) },

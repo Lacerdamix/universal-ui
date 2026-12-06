@@ -1,0 +1,16 @@
+{
+  "name": "grouped-list",
+  "title": "Grouped List",
+  "category": "navegacao",
+  "status": "experimental",
+  "description": "Lista agrupada de navegação, como os Ajustes do celular: seções com título, linhas tocáveis com ícone, descrição, valor à direita e seta, e nota embaixo. Serve de menu no celular no lugar do menu lateral (ex.: a aba Gerir). Cada linha é botão ou, com `render`, o Link do roteador. Não decide permissão: recebe só os itens que a pessoa pode ver.",
+  "exports": ["GroupedList", "GroupedListSection", "GroupedListItem"],
+  "props": [
+    "GroupedListSection: title, footer, headingLevel (padrão 2)",
+    "GroupedListItem: icon, description, meta (valor ou selo à direita), chevron (padrão true), render (Link do roteador), disabled e os atributos de <button>"
+  ],
+  "dependencies": [],
+  "uses": [],
+  "covers": [],
+  "related": ["bottom-navigation", "navbar", "card"]
+}

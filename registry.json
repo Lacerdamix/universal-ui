@@ -634,6 +634,29 @@
       }
     },
     {
+      "name": "grouped-list",
+      "type": "registry:component",
+      "title": "Grouped List",
+      "description": "Lista agrupada de navegação, como os Ajustes do celular: seções com título, linhas tocáveis com ícone, descrição, valor à direita e seta, e nota embaixo. Serve de menu no celular no lugar do menu lateral (ex.: a aba Gerir). Cada linha é botão ou, com `render`, o Link do roteador. Não decide permissão: recebe só os itens que a pessoa pode ver.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@uui/tokens"
+      ],
+      "categories": [
+        "navegacao"
+      ],
+      "files": [
+        {
+          "path": "packages/ui/src/grouped-list/grouped-list.tsx",
+          "type": "registry:component",
+          "target": "components/uui/grouped-list/grouped-list.tsx"
+        }
+      ],
+      "meta": {
+        "status": "experimental"
+      }
+    },
+    {
       "name": "hover-card",
       "type": "registry:component",
       "title": "Hover Card",
@@ -736,7 +759,7 @@
       "name": "mode-toggle",
       "type": "registry:component",
       "title": "Mode Toggle",
-      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor.",
+      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular; `button` é um botão simples na cor do modo, que mostra o modo atual e passa ao próximo a cada toque. Não decide permissão: recebe os modos do servidor.",
       "dependencies": [],
       "registryDependencies": [
         "@uui/tokens"

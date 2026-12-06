@@ -22,6 +22,7 @@ export * from "./empty-state/empty-state";
 export * from "./field/field";
 export * from "./field-group/field-group";
 export * from "./file-upload/file-upload";
+export * from "./grouped-list/grouped-list";
 export * from "./hover-card/hover-card";
 export * from "./input/input";
 export * from "./link/link";
