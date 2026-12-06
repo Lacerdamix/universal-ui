@@ -68,18 +68,26 @@ export interface GroupedListItemProps extends Omit<useRender.ComponentProps<"but
 
 /**
  * Linha da lista. É um `<button>`; para link use `render`: `<GroupedListItem render={<Link to="/salas" />}>Salas</GroupedListItem>`.
+ * Link com `disabled` vira `<a role="link" aria-disabled="true">` sem `href`, fora da ordem do Tab e sem clique: não navega.
  * Área de toque de no mínimo 56 px de altura.
  */
+// Padrão de link desabilitado (WAI-ARIA): `<a>` sem href, com role="link" e aria-disabled. O texto entra pelo useRender.
+// biome-ignore lint/a11y/useValidAnchor: link desabilitado de propósito, sem destino
+// biome-ignore lint/a11y/useAnchorContent: o conteúdo é colocado pelo useRender
+const DEAD_LINK = <a role="link" aria-disabled="true" />;
+
 export const GroupedListItem = forwardRef<HTMLElement, GroupedListItemProps>(function GroupedListItem(
-  { icon, description, meta, chevron = true, render, className, children, ...props },
+  { icon, description, meta, chevron = true, render, disabled, onClick, className, children, ...props },
   ref,
 ) {
+  // Link não tem `disabled` no HTML: o elemento do app (com href ou `to`) sai e entra um link morto, anunciado como indisponível.
+  const deadLink = render != null && disabled === true;
   const row = useRender({
     defaultTagName: "button",
-    render,
+    render: deadLink ? DEAD_LINK : render,
     ref,
     props: {
-      ...(render == null ? { type: "button" as const } : {}),
+      ...(render == null ? { type: "button" as const, disabled, onClick } : deadLink ? {} : { onClick }),
       ...props,
       "data-slot": "grouped-list-item",
       className: cn(

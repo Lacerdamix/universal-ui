@@ -188,7 +188,7 @@ function ToastList({ closeLabel, swipeDirection }: { closeLabel: string; swipeDi
         <Base.Close
           data-slot="toast-close"
           className={cn(
-            "inline-flex size-8 flex-none cursor-pointer items-center justify-center rounded-uui-md border-0 bg-transparent p-0 text-uui-muted-foreground",
+            "-my-1.5 -mr-1.5 inline-flex size-11 flex-none cursor-pointer items-center justify-center rounded-uui-md border-0 bg-transparent p-0 text-uui-muted-foreground",
             "hover:bg-uui-accent hover:text-uui-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-uui-ring [&_svg]:size-4",
           )}
           aria-label={closeLabel}

@@ -28,6 +28,14 @@ describe("ModeToggle", () => {
     expect(container.innerHTML).toBe("");
   });
 
+  it.each(["full", "compact", "button"] as const)("com um modo que não está nas opções (%s), não aparece e avisa no console", (variant) => {
+    const erro = vi.spyOn(console, "error").mockImplementation(() => {});
+    const { container } = render(<ModeToggle options={dois} value={"gestao" as Modo} onValueChange={() => {}} variant={variant} />);
+    expect(container.innerHTML).toBe("");
+    expect(erro).toHaveBeenCalledWith(expect.stringContaining('o modo "gestao" não está nas opções'));
+    erro.mockRestore();
+  });
+
   it("é um grupo nomeado que marca o modo ativo", () => {
     render(<ModeToggle options={dois} value="familia" onValueChange={() => {}} />);
     const grupo = screen.getByRole("group", { name: "Modo do aplicativo" });

@@ -1,6 +1,6 @@
 {
   "package": "@lacerdamix/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "generatedBy": "scripts/gen.mjs",
   "css": {
     "tailwind": "@import \"tailwindcss\"; @import \"@lacerdamix/ui/theme.css\";",

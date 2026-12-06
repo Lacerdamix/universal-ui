@@ -13,6 +13,9 @@
   --uui-surface-elevated: #ffffff;
   --uui-primary: #18181b;
   --uui-primary-foreground: #fafafa;
+  /* Hover dos botões cheios: afasta o fundo da cor do texto, para o contraste nunca cair (claro escurece, escuro clareia).
+     Tema com texto claro sobre a cor principal também no escuro troca para black. Conferido em src/test/hover-contraste.test.ts. */
+  --uui-primary-hover: color-mix(in srgb, var(--uui-primary) 85%, black);
   --uui-secondary: #f4f4f5;
   --uui-secondary-foreground: #18181b;
   --uui-muted: #f4f4f5;
@@ -33,6 +36,7 @@
   --uui-warning-subtle: #fef3c7;
   --uui-error: #b91c1c;
   --uui-error-foreground: #ffffff;
+  --uui-error-hover: color-mix(in srgb, var(--uui-error) 85%, black);
   --uui-error-subtle: #fee2e2;
   --uui-info: #1d4ed8;
   --uui-info-foreground: #ffffff;
@@ -110,6 +114,7 @@
   --uui-surface-elevated: #1c1c20;
   --uui-primary: #fafafa;
   --uui-primary-foreground: #18181b;
+  --uui-primary-hover: color-mix(in srgb, var(--uui-primary) 85%, white);
   --uui-secondary: #27272a;
   --uui-secondary-foreground: #fafafa;
   --uui-muted: #1f1f23;
@@ -129,6 +134,7 @@
   --uui-warning-subtle: #3a2a05;
   --uui-error: #f87171;
   --uui-error-foreground: #450a0a;
+  --uui-error-hover: color-mix(in srgb, var(--uui-error) 85%, white);
   --uui-error-subtle: #3f1212;
   --uui-info: #60a5fa;
   --uui-info-foreground: #0b1b3f;

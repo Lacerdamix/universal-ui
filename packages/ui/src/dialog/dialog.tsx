@@ -54,7 +54,7 @@ export function DialogContent({ size = "md", closeLabel = "Fechar", className, c
           <Base.Close
             data-slot="dialog-close-x"
             className={cn(
-              "absolute top-4 right-4 inline-flex size-8 cursor-pointer items-center justify-center rounded-uui-md border-0 bg-transparent p-0 text-uui-muted-foreground",
+              "absolute top-2.5 right-2.5 inline-flex size-11 cursor-pointer items-center justify-center rounded-uui-md border-0 bg-transparent p-0 text-uui-muted-foreground",
               "hover:bg-uui-accent hover:text-uui-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-uui-ring [&_svg]:size-4",
             )}
             aria-label={closeLabel}

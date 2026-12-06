@@ -18,11 +18,11 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        primary: "bg-uui-primary text-uui-primary-foreground hover:not-data-disabled:bg-uui-primary/85",
+        primary: "bg-uui-primary text-uui-primary-foreground hover:not-data-disabled:bg-uui-primary-hover",
         secondary: "bg-uui-secondary text-uui-secondary-foreground hover:not-data-disabled:bg-uui-accent",
         outline: "border-uui-input bg-transparent text-uui-foreground hover:not-data-disabled:bg-uui-accent",
         ghost: "bg-transparent text-uui-foreground hover:not-data-disabled:bg-uui-accent",
-        danger: "bg-uui-error text-uui-error-foreground hover:not-data-disabled:bg-uui-error/85",
+        danger: "bg-uui-error text-uui-error-foreground hover:not-data-disabled:bg-uui-error-hover",
         link: "h-auto! px-0! bg-transparent text-uui-link underline underline-offset-[0.2em] hover:not-data-disabled:decoration-2",
       },
       size: {

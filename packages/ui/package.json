@@ -1,6 +1,6 @@
 {
   "name": "@lacerdamix/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Biblioteca universal de componentes React: comportamento compartilhado, aparência por tema.",
   "license": "UNLICENSED",
   "private": false,

@@ -84,8 +84,88 @@ describe("GroupedList", () => {
     expect(onClick).not.toHaveBeenCalled();
   });
 
+  it("teclado: Tab passa pelas linhas na ordem, Enter e Espaço tocam o botão, Enter abre o link", async () => {
+    const onSalas = vi.fn();
+    const onReunioes = vi.fn();
+    const onEtiquetas = vi.fn((e: { preventDefault: () => void }) => e.preventDefault());
+    render(
+      <GroupedList>
+        <GroupedListSection title="Culto">
+          <GroupedListItem onClick={onSalas}>Salas</GroupedListItem>
+          <GroupedListItem onClick={onReunioes}>Reuniões</GroupedListItem>
+          <GroupedListItem render={<a href="#etiquetas" />} onClick={onEtiquetas}>
+            Etiquetas
+          </GroupedListItem>
+        </GroupedListSection>
+      </GroupedList>,
+    );
+    await userEvent.tab();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Salas" }));
+    await userEvent.keyboard("{Enter}");
+    expect(onSalas).toHaveBeenCalledOnce();
+    await userEvent.tab();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Reuniões" }));
+    await userEvent.keyboard(" ");
+    expect(onReunioes).toHaveBeenCalledOnce();
+    await userEvent.tab();
+    expect(document.activeElement).toBe(screen.getByRole("link", { name: "Etiquetas" }));
+    await userEvent.keyboard("{Enter}");
+    expect(onEtiquetas).toHaveBeenCalledOnce();
+  });
+
+  it("link desabilitado não navega: sem href, fora do Tab, sem clique e anunciado como indisponível", async () => {
+    const onClick = vi.fn();
+    render(
+      <GroupedList>
+        <GroupedListSection title="Controle">
+          <GroupedListItem>Salas</GroupedListItem>
+          <GroupedListItem render={<a href="#auditoria" />} disabled onClick={onClick}>
+            Auditoria
+          </GroupedListItem>
+          <GroupedListItem>Sair</GroupedListItem>
+        </GroupedListSection>
+      </GroupedList>,
+    );
+    const link = screen.getByRole("link", { name: "Auditoria" });
+    expect(link.getAttribute("aria-disabled")).toBe("true");
+    expect(link.hasAttribute("href")).toBe(false);
+    expect(link.hasAttribute("disabled")).toBe(false);
+    await userEvent.click(link);
+    expect(onClick).not.toHaveBeenCalled();
+    expect(window.location.hash).not.toBe("#auditoria");
+    await userEvent.tab();
+    await userEvent.tab();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Sair" }));
+  });
+
+  it("botão desabilitado fica fora do Tab", async () => {
+    render(
+      <GroupedList>
+        <GroupedListSection title="Controle">
+          <GroupedListItem disabled>Auditoria</GroupedListItem>
+          <GroupedListItem>Sair</GroupedListItem>
+        </GroupedListSection>
+      </GroupedList>,
+    );
+    await userEvent.tab();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Sair" }));
+  });
+
   it("não tem violações de acessibilidade", async () => {
     const { container } = render(<Exemplo />);
+    await expectNoA11yViolations(container);
+  });
+
+  it("link desabilitado não tem violações de acessibilidade", async () => {
+    const { container } = render(
+      <GroupedList>
+        <GroupedListSection title="Controle">
+          <GroupedListItem render={<a href="#auditoria" />} disabled>
+            Auditoria
+          </GroupedListItem>
+        </GroupedListSection>
+      </GroupedList>,
+    );
     await expectNoA11yViolations(container);
   });
 });

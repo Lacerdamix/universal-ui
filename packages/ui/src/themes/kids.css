@@ -13,6 +13,8 @@
   --uui-surface-elevated: #ffffff;
   --uui-primary: #227640;
   --uui-primary-foreground: #ffffff;
+  /* Texto claro sobre a cor principal nos dois modos: o hover escurece também no escuro. */
+  --uui-primary-hover: color-mix(in srgb, var(--uui-primary) 85%, black);
   --uui-secondary: #e6ede8;
   --uui-secondary-foreground: #14211a;
   --uui-muted: #ecf1ee;

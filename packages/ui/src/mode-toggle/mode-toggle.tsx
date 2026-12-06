@@ -15,7 +15,7 @@ export interface ModeToggleOption<V extends string = string> {
 export interface ModeToggleProps<V extends string = string> extends Omit<HTMLAttributes<HTMLDivElement>, "onChange" | "defaultValue"> {
   /** Modos que a pessoa tem. Com menos de dois, o alternador não aparece. Quem decide os modos é o servidor, não a tela. */
   options: ModeToggleOption<V>[];
-  /** Modo ativo (controlado). */
+  /** Modo ativo (controlado). Tem de estar em `options`; se não estiver, o alternador não aparece e avisa no console. */
   value: V;
   /** Chamado só quando a pessoa escolhe um modo diferente do ativo. */
   onValueChange: (value: V) => void;
@@ -49,10 +49,13 @@ export function ModeToggle<V extends string = string>({
 }: ModeToggleProps<V>) {
   if (options.length < 2) return null;
   const compact = variant === "compact";
-  const index = Math.max(
-    0,
-    options.findIndex((o) => o.value === value),
-  );
+  const index = options.findIndex((o) => o.value === value);
+  if (index < 0) {
+    // Modo que não está na lista: mostrar o primeiro como se fosse o atual esconderia um erro do app,
+    // que pode decidir permissão pelo modo. O alternador some e o erro aparece no console.
+    console.error(`ModeToggle: o modo "${String(value)}" não está nas opções (${options.map((o) => o.value).join(", ")}). O alternador não aparece.`);
+    return null;
+  }
 
   if (variant === "button") {
     const current = options[index] as ModeToggleOption<V>;
@@ -67,7 +70,7 @@ export function ModeToggle<V extends string = string>({
           className={cn(
             "m-0 box-border inline-flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-full border-0 px-4",
             "bg-uui-primary font-[inherit] text-sm font-semibold leading-none text-uui-primary-foreground shadow-uui-sm",
-            "transition-colors duration-(--uui-duration) ease-uui [-webkit-tap-highlight-color:transparent] hover:bg-uui-primary/85",
+            "transition-colors duration-(--uui-duration) ease-uui [-webkit-tap-highlight-color:transparent] hover:bg-uui-primary-hover",
             "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-uui-ring",
             "[&_svg]:size-4.5 [&_svg]:flex-none",
           )}

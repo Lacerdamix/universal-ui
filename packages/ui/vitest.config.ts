@@ -8,7 +8,7 @@ export default defineConfig({
     globals: true,
     setupFiles: ["./src/test/setup.ts"],
     include: ["src/**/*.test.{ts,tsx}"],
-    // Só os temas são lidos como texto (`?raw`) para medir contraste; o resto do CSS fica fora dos testes.
-    css: { include: [/src\/themes\/.*\.css/] },
+    // Só os temas e os tokens são lidos como texto (`?raw`) para medir contraste; o resto do CSS fica fora dos testes.
+    css: { include: [/src\/themes\/.*\.css/, /src\/styles\/tokens\.css/] },
   },
 });

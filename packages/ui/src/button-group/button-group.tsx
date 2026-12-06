@@ -65,7 +65,7 @@ export const ToggleButton = forwardRef<HTMLButtonElement, ToggleButtonProps>(fun
       // Ligado: preenchido, contra o contorno do desligado. Mais específico que o hover das variantes do Button.
       className={cn(
         "aria-pressed:border-uui-primary aria-pressed:bg-uui-primary aria-pressed:text-uui-primary-foreground",
-        "aria-pressed:hover:not-data-disabled:bg-uui-primary/85",
+        "aria-pressed:hover:not-data-disabled:bg-uui-primary-hover",
         className,
       )}
       // O Button não chama onClick quando está desabilitado ou em loading, então o estado também não muda.
