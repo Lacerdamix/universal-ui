@@ -1,6 +1,6 @@
 {
   "name": "@lacerdamix/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Biblioteca universal de componentes React: comportamento compartilhado, aparência por tema.",
   "license": "UNLICENSED",
   "private": false,
@@ -110,6 +110,10 @@
     "./file-upload": {
       "types": "./dist/file-upload/file-upload.d.ts",
       "import": "./dist/file-upload/file-upload.js"
+    },
+    "./grouped-list": {
+      "types": "./dist/grouped-list/grouped-list.d.ts",
+      "import": "./dist/grouped-list/grouped-list.js"
     },
     "./hover-card": {
       "types": "./dist/hover-card/hover-card.d.ts",

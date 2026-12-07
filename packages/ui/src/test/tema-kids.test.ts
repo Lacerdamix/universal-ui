@@ -97,8 +97,10 @@ describe("tema kids", () => {
     expect(familia["--kids-purple"]).toBe("#920fea");
   });
 
-  it("declara Aktiv Grotesk com a pilha do sistema como reserva, sem arquivo de fonte", () => {
-    expect(css).toMatch(/--uui-font-sans:\s*"Aktiv Grotesk",\s*ui-sans-serif, system-ui/);
+  it("declara a Inter com a pilha do sistema como reserva, sem arquivo de fonte", () => {
+    expect(css).toMatch(/--uui-font-sans:\s*"Inter Variable",\s*"Inter",\s*ui-sans-serif, system-ui/);
+    expect(css).toMatch(/--uui-font-heading:\s*var\(--uui-font-sans\)/);
+    expect(css).not.toMatch(/Aktiv/);
     expect(css).not.toMatch(/@font-face|url\(/);
   });
 });

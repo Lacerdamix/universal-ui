@@ -1,6 +1,6 @@
 {
   "package": "@lacerdamix/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "generatedBy": "scripts/gen.mjs",
   "css": {
     "tailwind": "@import \"tailwindcss\"; @import \"@lacerdamix/ui/theme.css\";",
@@ -835,6 +835,34 @@
       "source": null
     },
     {
+      "name": "grouped-list",
+      "title": "Grouped List",
+      "category": "navegacao",
+      "status": "experimental",
+      "description": "Lista agrupada de navegação, como os Ajustes do celular: seções com título, linhas tocáveis com ícone, descrição, valor à direita e seta, e nota embaixo. Serve de menu no celular no lugar do menu lateral (ex.: a aba Gerir). Cada linha é botão ou, com `render`, o Link do roteador. Não decide permissão: recebe só os itens que a pessoa pode ver.",
+      "import": "import { GroupedList, GroupedListSection, GroupedListItem } from \"@lacerdamix/ui\";",
+      "path": "packages/ui/src/grouped-list/grouped-list.tsx",
+      "story": "packages/ui/src/grouped-list/grouped-list.stories.tsx",
+      "exports": [
+        "GroupedList",
+        "GroupedListSection",
+        "GroupedListItem"
+      ],
+      "props": [
+        "GroupedListSection: title, footer, headingLevel (padrão 2)",
+        "GroupedListItem: icon, description, meta (valor ou selo à direita), chevron (padrão true), render (Link do roteador), disabled e os atributos de <button>"
+      ],
+      "dependencies": [],
+      "uses": [],
+      "related": [
+        "bottom-navigation",
+        "navbar",
+        "card"
+      ],
+      "covers": [],
+      "source": null
+    },
+    {
       "name": "hover-card",
       "title": "Hover Card",
       "category": "fundamentais",
@@ -981,7 +1009,7 @@
       "title": "Mode Toggle",
       "category": "navegacao",
       "status": "experimental",
-      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular. Não decide permissão: recebe os modos do servidor.",
+      "description": "Alternador do modo do aplicativo (ex.: Família / Ministério), no comportamento do alternador do Serve: some quando a pessoa tem um modo só, marca o ativo com preenchimento e aria-pressed e só avisa quando o modo muda. `full` ocupa a largura; `compact` cabe na barra do topo do celular; `button` é um botão simples na cor do modo, que mostra o modo atual e passa ao próximo a cada toque. Não decide permissão: recebe os modos do servidor.",
       "import": "import { ModeToggle } from \"@lacerdamix/ui\";",
       "path": "packages/ui/src/mode-toggle/mode-toggle.tsx",
       "story": "packages/ui/src/mode-toggle/mode-toggle.stories.tsx",
@@ -992,8 +1020,9 @@
         "options: { value, label, icon? }[] (menos de dois: não renderiza)",
         "value",
         "onValueChange(value)",
-        "variant full|compact",
-        "label (nome do grupo, padrão \"Modo do aplicativo\")"
+        "variant full|compact|button",
+        "label (nome do grupo, padrão \"Modo do aplicativo\")",
+        "switchLabel(next) (só no button; padrão \"Trocar para {próximo}\")"
       ],
       "dependencies": [],
       "uses": [],

@@ -8,6 +8,7 @@
   /* --uui-surface-elevated: ; */
   /* --uui-primary: ; */
   /* --uui-primary-foreground: ;  contraste mínimo 4,5:1 sobre --uui-primary */
+  /* --uui-primary-hover: ;  só se o texto do botão for claro também no escuro: color-mix(in srgb, var(--uui-primary) 85%, black) */
   /* --uui-secondary: ; --uui-secondary-foreground: ; */
   /* --uui-muted: ; --uui-muted-foreground: ; */
   /* --uui-accent: ; --uui-accent-foreground: ; */

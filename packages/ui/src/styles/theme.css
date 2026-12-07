@@ -8,6 +8,7 @@
   --color-uui-surface-elevated: var(--uui-surface-elevated);
   --color-uui-primary: var(--uui-primary);
   --color-uui-primary-foreground: var(--uui-primary-foreground);
+  --color-uui-primary-hover: var(--uui-primary-hover);
   --color-uui-secondary: var(--uui-secondary);
   --color-uui-secondary-foreground: var(--uui-secondary-foreground);
   --color-uui-muted: var(--uui-muted);
@@ -27,6 +28,7 @@
   --color-uui-warning-subtle: var(--uui-warning-subtle);
   --color-uui-error: var(--uui-error);
   --color-uui-error-foreground: var(--uui-error-foreground);
+  --color-uui-error-hover: var(--uui-error-hover);
   --color-uui-error-subtle: var(--uui-error-subtle);
   --color-uui-info: var(--uui-info);
   --color-uui-info-foreground: var(--uui-info-foreground);
